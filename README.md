@@ -4,6 +4,14 @@
 
 # AI use cases. Real questions. Documented evidence.
 
+**Connect your existing AI stack.**  
+**Measure AI behavior continuously.**  
+**Generate verifiable evidence on demand.**
+
+**One measurement layer.**  
+**Multiple use cases.**  
+**Multiple infrastructures.**
+
 **From AI operations to verifiable evidence.**
 
 The Evidence Pack approach starts with EU AI Act documentation, with ISO and due diligence as planned extensions.
@@ -41,7 +49,7 @@ Use measured signals and their provenance to investigate unexpected behavior and
 
 ## Explore 7 AI needs — choose a live demo
 
-**One measurement primitive. Multiple applications. Multiple infrastructures.**
+
 
 Start with the problem your team needs to solve. Each link opens a published NeoMundi demonstration; the detailed cases below distinguish **illustrative demos** from **documented pilot evidence**.
 
