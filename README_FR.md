@@ -4,6 +4,14 @@
 
 # Des problèmes métier. Des résultats documentés. Des preuves consultables.
 
+**Connectez votre infrastructure IA existante.**  
+**Mesurez le comportement des IA en continu.**  
+**Générez des preuves vérifiables à la demande.**
+
+**Une couche de mesure.**  
+**De multiples cas d’usage.**  
+**De multiples infrastructures.**
+
 **Des opérations IA aux preuves vérifiables.**
 
 L'approche Evidence Packs commence par la documentation EU AI Act, avec ISO et due diligence comme extensions prévues.
@@ -41,7 +49,7 @@ Appuyez-vous sur les signaux mesurés et leur provenance pour examiner les compo
 
 ## Explorer 7 besoins IA — accéder aux démonstrations
 
-**Une primitive de mesure. De multiples applications. De multiples infrastructures.**
+
 
 Partez du problème que votre équipe veut résoudre. Chaque lien mène à une démonstration NeoMundi publiée ; les fiches détaillées distinguent les **démos illustratives** des **preuves documentées des pilotes**.
 
