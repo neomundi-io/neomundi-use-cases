@@ -4,10 +4,6 @@
 
 # AI use cases. Real questions. Documented evidence.
 
-**Connect your existing AI stack.**  
-**Measure AI behavior continuously.**  
-**Generate verifiable evidence on demand.**
-
 **One measurement layer.**  
 **Multiple use cases.**  
 **Multiple infrastructures.**
@@ -15,10 +11,6 @@
 **From AI operations to verifiable evidence.**
 
 The Evidence Pack approach starts with EU AI Act documentation, with ISO and due diligence as planned extensions.
-
-**Know what your AI does. Prove what happened. Less guesswork. More evidence.**
-
-**Measure AI behavior at runtime to help identify anomalies, monitor changes over time and inform operational decisions.**
 
 Use measured signals and their provenance to investigate unexpected behavior and produce independently verifiable evidence. Each use case retains its documented scope and limitations.
 
