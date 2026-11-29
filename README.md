@@ -16,7 +16,14 @@ Use measured signals and their provenance to investigate unexpected behavior and
 
 **INSTALL → TRACE → MEASURE → VERIFY → ACT**
 
-**[Explore live demos](https://neomundi.io/demo/)** · **[View 7 AI needs](#explore-7-ai-needs--choose-a-live-demo)** · **[Discuss a deployment](https://neomundi.io/contact-us/)**
+[![EU AI Act Evidence Pack](https://img.shields.io/badge/EU_AI_Act-Evidence_Pack_demonstration-D4A545?style=flat-square)](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
+[![Measurement](https://img.shields.io/badge/Measurement-Measure-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement)
+[![Integrations](https://img.shields.io/badge/Integrations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
+[![Station](https://img.shields.io/badge/Station-Observe-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
+[![Evidence](https://img.shields.io/badge/Evidence-Verify-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway)
+[![SDK](https://img.shields.io/pypi/v/neomundi?style=flat-square&label=pip%20install%20neomundi)](https://pypi.org/project/neomundi/)
+
+**[Explore live demos](https://neomundi.io/demo/)** · **[View 8 AI needs](#explore-8-ai-needs--choose-a-live-demo)** · **[Discuss a deployment](https://neomundi.io/contact-us/)**
 
 [Product architecture](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md) · [All components](https://github.com/orgs/neomundi-io/repositories)
 
@@ -39,7 +46,7 @@ Use measured signals and their provenance to investigate unexpected behavior and
 
 ---
 
-## Explore 7 AI needs — choose a live demo
+## Explore 8 AI needs — choose a live demo
 
 
 
@@ -54,8 +61,11 @@ Start with the problem your team needs to solve. Each link opens a published Neo
 | **05 · Healthcare AI** | What can be examined in a sensitive AI scenario? | [Live demo 3 — healthcare](https://neomundi.io/demo-3/) |
 | **06 · Model comparison** | How can you compare AI model responses? | [Live demo 2 — model comparison](https://neomundi.io/demo-2/) |
 | **07 · Conflicting answers** | What happens when two answers disagree? | [Live demo 7 — opposite answers](https://neomundi.io/demo-7/) |
+| **08 · EU AI Act evidence dossier** | What does a structured evidence dossier actually contain — and what does it not establish? | [**EU AI Act Evidence Pack — download and verify it**](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) |
 
 **Explore a need → inspect the demonstration → open the underlying documentation.** Live demos are product illustrations, not additional pilot results.
+
+⚠ **Need 08 is different in kind, and that is the point.** The other seven open a product illustration. Need 08 opens a **real pack of 248 instrumented observations**, downloadable, with a published SHA-256 manifest and keyless per-observation verification. 🔴 It remains a **demonstration pack, not a client offer**, it carries **no compliance verdict**, and in that dossier **0 of 30 requirements are fully documented by measurement**. The [demonstration](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) states all of it.
 
 ---
 

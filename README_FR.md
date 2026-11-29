@@ -16,7 +16,14 @@ Appuyez-vous sur les signaux mesurés et leur provenance pour examiner les compo
 
 **INSTALL → TRACE → MEASURE → VERIFY → ACT**
 
-**[Explorer les démos](https://neomundi.io/fr/demo/)** · **[Voir les 7 besoins](#explorer-7-besoins-ia--accéder-aux-démonstrations)** · **[Étudier un déploiement](https://neomundi.io/fr/contact/)**
+[![Evidence Pack EU AI Act](https://img.shields.io/badge/EU_AI_Act-d%C3%A9monstration_Evidence_Pack-D4A545?style=flat-square)](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
+[![Mesure](https://img.shields.io/badge/Mesure-Mesurer-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement)
+[![Intégrations](https://img.shields.io/badge/Int%C3%A9grations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
+[![Station](https://img.shields.io/badge/Station-Observer-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
+[![Evidence](https://img.shields.io/badge/Evidence-V%C3%A9rifier-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway)
+[![SDK](https://img.shields.io/pypi/v/neomundi?style=flat-square&label=pip%20install%20neomundi)](https://pypi.org/project/neomundi/)
+
+**[Explorer les démos](https://neomundi.io/fr/demo/)** · **[Voir les 8 besoins](#explorer-8-besoins-ia--accéder-aux-démonstrations)** · **[Étudier un déploiement](https://neomundi.io/fr/contact/)**
 
 [Architecture produit](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.fr.md) · [Tous les composants](https://github.com/orgs/neomundi-io/repositories)
 
@@ -39,7 +46,7 @@ Appuyez-vous sur les signaux mesurés et leur provenance pour examiner les compo
 
 ---
 
-## Explorer 7 besoins IA — accéder aux démonstrations
+## Explorer 8 besoins IA — accéder aux démonstrations
 
 
 
@@ -54,8 +61,11 @@ Partez du problème que votre équipe veut résoudre. Chaque lien mène à une d
 | **05 · IA en santé** | Que peut-on examiner dans un contexte sensible ? | [Démo 3 — santé](https://neomundi.io/fr/demo-3/) |
 | **06 · Comparaison de modèles** | Comment comparer les réponses des modèles ? | [Démo 2 — comparaison](https://neomundi.io/fr/demo-2/) |
 | **07 · Réponses contradictoires** | Que se passe-t-il lorsque deux réponses s'opposent ? | [Démo 7 — réponses opposées](https://neomundi.io/fr/demo-7/) |
+| **08 · Dossier de preuve EU AI Act** | Que contient réellement un dossier de preuve structuré — et qu'est-ce qu'il n'établit pas ? | [**Evidence Pack EU AI Act — le télécharger et le vérifier**](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) |
 
 **Choisir un besoin → voir la démo → consulter les documents techniques.** Les démos illustrent des parcours produit ; elles ne constituent pas des résultats pilotes supplémentaires.
+
+⚠ **Le besoin 08 est d'une autre nature, et c'est précisément l'intérêt.** Les sept autres ouvrent une illustration produit. Le besoin 08 ouvre un **pack réel de 248 observations instrumentées**, téléchargeable, avec un manifeste SHA-256 publié et une vérification par observation sans clé. 🔴 Il reste un **pack de démonstration, pas une offre client**, il ne porte **aucun verdict de conformité**, et dans ce dossier **0 des 30 exigences ne sont entièrement documentées par la mesure**. La [démonstration](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) le dit en toutes lettres.
 
 ---
 
