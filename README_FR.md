@@ -4,6 +4,10 @@
 
 # Des problèmes métier. Des résultats documentés. Des preuves consultables.
 
+**Des opérations IA aux preuves vérifiables.**
+
+L'approche Evidence Packs commence par la documentation EU AI Act, avec ISO et due diligence comme extensions prévues.
+
 **Savoir ce que fait votre IA. Prouver ce qui s'est passé. Moins de suppositions. Plus de preuves.**
 
 **Mesurez le comportement des IA en exécution pour aider à repérer les anomalies, surveiller les évolutions dans la durée et éclairer les décisions opérationnelles.**

@@ -4,6 +4,10 @@
 
 # AI use cases. Real questions. Documented evidence.
 
+**From AI operations to verifiable evidence.**
+
+The Evidence Pack approach starts with EU AI Act documentation, with ISO and due diligence as planned extensions.
+
 **Know what your AI does. Prove what happened. Less guesswork. More evidence.**
 
 **Measure AI behavior at runtime to help identify anomalies, monitor changes over time and inform operational decisions.**
