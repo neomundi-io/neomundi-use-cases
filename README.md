@@ -167,6 +167,8 @@ The cases below keep **measurement**, **evidence** and **downstream decisions** 
 
 ## Explore more — technical depth and independent reviews
 
+[Infrastructure and programme support](https://github.com/neomundi-io#infrastructure-and-programme-support).
+
 | Resource | Explore |
 | --- | --- |
 | **Complete pilot catalogue** | [12 documented entries, evidence levels and technical references](CATALOG.md) |
