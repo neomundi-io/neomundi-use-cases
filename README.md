@@ -21,7 +21,7 @@ Explore documented AI use cases, their demos and the evidence available for each
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/neomundi-io/neomundi-use-cases/main/assets/use-cases-journey-en-dark.svg">
-    <img alt="Use case journey: choose one of seven business needs, explore a live product demo, examine the documented evidence and its limits, then access technical protocols and resources." src="https://raw.githubusercontent.com/neomundi-io/neomundi-use-cases/main/assets/use-cases-journey-en-light.svg" width="100%">
+    <img alt="Use case journey: choose a business need, explore a live product demo, examine the documented evidence and its limits, then access technical protocols and resources." src="https://raw.githubusercontent.com/neomundi-io/neomundi-use-cases/main/assets/use-cases-journey-en-light.svg" width="100%">
   </picture>
 </p>
 
