@@ -6,9 +6,9 @@
 
 Explorez des cas d’usage documentés, leurs démonstrations et les preuves disponibles pour chacun.
 
-[![Explorer les démos NeoMundi](https://img.shields.io/static/v1?label=Cas%20d%E2%80%99usage&message=Explorer%20les%20d%C3%A9mos&color=1d4ed8&style=flat)](https://neomundi.io/fr/demo/)
+[![Explorer les démos NeoMundi](https://img.shields.io/static/v1?label=Cas%20d%E2%80%99usage&message=Explorer%20les%20d%C3%A9mos&color=1d4ed8&style=flat)](#explorer-8-besoins-ia--accéder-aux-démonstrations)
 
-[Voir les 8 besoins](#explorer-8-besoins-ia--accéder-aux-démonstrations) · [Voir l’Evidence Pack](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) · [Étudier un déploiement](https://neomundi.io/fr/contact/)
+[Cas documentés](#cas-documentés--problèmes-preuves-et-démonstrations) · [Dépôt de vérification](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/README.fr.md)
 
 [Essayer l’API · 500 observations offertes](https://controltower.neomundi.io/welcome)
 
