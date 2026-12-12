@@ -29,6 +29,8 @@ Use measured signals and their provenance to investigate unexpected behavior and
 
 **[neomundi.io](https://neomundi.io/)**
 
+[Try the measurement API](https://controltower.neomundi.io/welcome)
+
 </div>
 
 ---
