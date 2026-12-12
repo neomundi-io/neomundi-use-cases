@@ -4,32 +4,13 @@
 
 # AI use cases. Real questions. Documented evidence.
 
-**One measurement layer.**  
-**Multiple use cases.**  
-**Multiple infrastructures.**
+Explore documented AI use cases, their demos and the evidence available for each.
 
-**From AI operations to verifiable evidence.**
+[![Explore the NeoMundi demos](https://img.shields.io/static/v1?label=Use%20cases&message=Explore%20live%20demos&color=1d4ed8&style=flat)](https://neomundi.io/demo/)
 
-The Evidence Pack approach starts with EU AI Act documentation, with ISO and due diligence as planned extensions.
+[View 8 AI needs](#explore-8-ai-needs--choose-a-live-demo) · [View the Evidence Pack](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) · [Discuss a deployment](https://neomundi.io/contact-us/)
 
-Use measured signals and their provenance to investigate unexpected behavior and produce independently verifiable evidence. Each use case retains its documented scope and limitations.
-
-**INSTALL → TRACE → MEASURE → VERIFY → ACT**
-
-[![EU AI Act Evidence Pack](https://img.shields.io/badge/EU_AI_Act-Evidence_Pack_demonstration-D4A545?style=flat-square)](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
-[![Measurement](https://img.shields.io/badge/Measurement-Measure-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement)
-[![Integrations](https://img.shields.io/badge/Integrations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
-[![Station](https://img.shields.io/badge/Station-Observe-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
-[![Evidence](https://img.shields.io/badge/Evidence-Verify-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway)
-[![SDK](https://img.shields.io/pypi/v/neomundi?style=flat-square&label=pip%20install%20neomundi)](https://pypi.org/project/neomundi/)
-
-**[Explore live demos](https://neomundi.io/demo/)** · **[View 8 AI needs](#explore-8-ai-needs--choose-a-live-demo)** · **[Discuss a deployment](https://neomundi.io/contact-us/)**
-
-[Product architecture](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.md) · [All components](https://github.com/orgs/neomundi-io/repositories)
-
-**[neomundi.io](https://neomundi.io/)**
-
-[Try the measurement API](https://controltower.neomundi.io/welcome)
+[Try the API · 500 free observations](https://controltower.neomundi.io/welcome)
 
 </div>
 
