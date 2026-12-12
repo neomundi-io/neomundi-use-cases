@@ -21,7 +21,7 @@ Explorez des cas d’usage documentés, leurs démonstrations et les preuves dis
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/neomundi-io/neomundi-use-cases/main/assets/use-cases-journey-fr-dark.svg">
-    <img alt="Parcours des cas d'usage : choisir parmi sept besoins métier, voir une démonstration, examiner les preuves et leurs limites, puis consulter les protocoles et ressources techniques." src="https://raw.githubusercontent.com/neomundi-io/neomundi-use-cases/main/assets/use-cases-journey-fr-light.svg" width="100%">
+    <img alt="Parcours des cas d'usage : choisir un besoin métier, voir une démonstration, examiner les preuves et leurs limites, puis consulter les protocoles et ressources techniques." src="https://raw.githubusercontent.com/neomundi-io/neomundi-use-cases/main/assets/use-cases-journey-fr-light.svg" width="100%">
   </picture>
 </p>
 
@@ -166,6 +166,8 @@ Les cas ci-dessous distinguent **mesure**, **preuve** et **décision en aval**. 
 ---
 
 ## Pour aller plus loin — ressources et revues indépendantes
+
+[Infrastructure et programmes de soutien](https://github.com/neomundi-io/.github/blob/main/profile/README.fr.md#infrastructure-et-programmes-de-soutien).
 
 | Ressource | Accéder |
 | --- | --- |
