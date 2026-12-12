@@ -4,32 +4,13 @@
 
 # Des problèmes métier. Des résultats documentés. Des preuves consultables.
 
-**Une couche de mesure.**  
-**De multiples cas d’usage.**  
-**De multiples infrastructures.**
+Explorez des cas d’usage documentés, leurs démonstrations et les preuves disponibles pour chacun.
 
-**Des opérations IA aux preuves vérifiables.**
+[![Explorer les démos NeoMundi](https://img.shields.io/static/v1?label=Cas%20d%E2%80%99usage&message=Explorer%20les%20d%C3%A9mos&color=1d4ed8&style=flat)](https://neomundi.io/fr/demo/)
 
-L'approche Evidence Packs commence par la documentation EU AI Act, avec ISO et due diligence comme extensions prévues.
+[Voir les 8 besoins](#explorer-8-besoins-ia--accéder-aux-démonstrations) · [Voir l’Evidence Pack](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) · [Étudier un déploiement](https://neomundi.io/fr/contact/)
 
-Appuyez-vous sur les signaux mesurés et leur provenance pour examiner les comportements inattendus et produire des preuves vérifiables indépendamment. Chaque cas d'usage conserve son périmètre et ses limites documentés.
-
-**INSTALL → TRACE → MEASURE → VERIFY → ACT**
-
-[![Evidence Pack EU AI Act](https://img.shields.io/badge/EU_AI_Act-d%C3%A9monstration_Evidence_Pack-D4A545?style=flat-square)](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
-[![Mesure](https://img.shields.io/badge/Mesure-Mesurer-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement)
-[![Intégrations](https://img.shields.io/badge/Int%C3%A9grations-Catalogue-7c3aed?style=flat-square)](https://github.com/neomundi-io/neomundi-integrations)
-[![Station](https://img.shields.io/badge/Station-Observer-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public)
-[![Evidence](https://img.shields.io/badge/Evidence-V%C3%A9rifier-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway)
-[![SDK](https://img.shields.io/pypi/v/neomundi?style=flat-square&label=pip%20install%20neomundi)](https://pypi.org/project/neomundi/)
-
-**[Explorer les démos](https://neomundi.io/fr/demo/)** · **[Voir les 8 besoins](#explorer-8-besoins-ia--accéder-aux-démonstrations)** · **[Étudier un déploiement](https://neomundi.io/fr/contact/)**
-
-[Architecture produit](https://github.com/neomundi-io/.github/blob/main/docs/PRODUCT_ARCHITECTURE.fr.md) · [Tous les composants](https://github.com/orgs/neomundi-io/repositories)
-
-**[neomundi.io](https://neomundi.io/)**
-
-[Essayer l’API de mesure](https://controltower.neomundi.io/welcome)
+[Essayer l’API · 500 observations offertes](https://controltower.neomundi.io/welcome)
 
 </div>
 
