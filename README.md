@@ -6,9 +6,9 @@
 
 Explore documented AI use cases, their demos and the evidence available for each.
 
-[![Explore the NeoMundi demos](https://img.shields.io/static/v1?label=Use%20cases&message=Explore%20live%20demos&color=1d4ed8&style=flat)](https://neomundi.io/demo/)
+[![Explore the NeoMundi demos](https://img.shields.io/static/v1?label=Use%20cases&message=Explore%20live%20demos&color=1d4ed8&style=flat)](#explore-8-ai-needs--choose-a-live-demo)
 
-[View 8 AI needs](#explore-8-ai-needs--choose-a-live-demo) · [View the Evidence Pack](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) · [Discuss a deployment](https://neomundi.io/contact-us/)
+[Documented use cases](#documented-use-cases--problems-evidence-demos) · [Evidence verifier repository](https://github.com/neomundi-io/neomundi-evidence-gateway)
 
 [Try the API · 500 free observations](https://controltower.neomundi.io/welcome)
 
