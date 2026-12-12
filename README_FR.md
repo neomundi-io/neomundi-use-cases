@@ -167,6 +167,8 @@ Les cas ci-dessous distinguent **mesure**, **preuve** et **décision en aval**. 
 
 ## Pour aller plus loin — ressources et revues indépendantes
 
+[Infrastructure et programmes de soutien](https://github.com/neomundi-io/.github/blob/main/profile/README.fr.md#infrastructure-et-programmes-de-soutien).
+
 | Ressource | Accéder |
 | --- | --- |
 | **Catalogue complet des pilotes** | [12 entrées documentées, niveaux de preuve et références](CATALOG_FR.md) |
