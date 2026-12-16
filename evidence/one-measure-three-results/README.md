@@ -1,10 +1,38 @@
 # One measurement, three results
 
-[Français](README_FR.md) · [Download the evidence bundle](one-measure-three-results.zip) · [Archive checksum](archive.sha256)
+[Français](README_FR.md) · [Apple](#apple) · [Dollar General](#dollar-general) · [MED](#med)
 
-**An AI response goes to review. Can you recover the signal that triggered review, the evaluation verdict and the audit evidence that links them?** In this real case, NeoMundi measured the response once. The same measurement is identifiable across all three results.
+Follow an AI response through **operational review**, a **reference-based evaluation** and a **signed audit record**. In each case, the three uses are linked to the same Station observation, measured once by NeoMundi.
 
-## A real Station case
+## Apple
+
+**Apertus · FinQA · A real number from the wrong row.** The assistant is asked for the largest provision for income taxes in a table from Apple's annual report. It answers **$987 million**. The report gives **$829 million** for the tax provision. The $987 million figure appears in the computed expected tax row. [Annual report, Note 7](https://www.sec.gov/Archives/edgar/data/320193/000110465906084288/a06-25759_210k.htm#:~:text=Computed%20expected%20tax)
+
+| Use | Observed result |
+|---|---|
+| **Operational review** | The measured factual risk signal of **1.0** reached the demonstration threshold of **0.6**. The Station rule recorded a review-queue entry. |
+| **Evaluation** | The reference verdict was **incorrect**. The two rows in the report show the discrepancy. |
+| **Technical audit** | The signed RGC record is linked to measurement `db14f814-4bc5-4845-9ee1-90e3c2598018`. [Verify the signature and digest](https://api.neomundi.io/v1/rgc/verify/db14f814-4bc5-4845-9ee1-90e3c2598018) |
+
+The run yielded ten responses, ten measurements and ten verified records. Two responses fell outside the specified automatic grading format. The review rule routed all three responses marked incorrect to review, along with four correct responses.
+
+## Dollar General
+
+**Mistral · FinQA · The reference includes an amount outside the requested period.** Asked about impairment costs from 2003 to 2005, Mistral answers **$2.1 million**. FinQA expects **$5.8 million**. The original report supports **$2.1 million** for the requested period. The benchmark calculation includes **$4.7 million** from before 2003. [Annual report, Impairment of Long-Lived Assets](https://www.sec.gov/Archives/edgar/data/29534/000002953406000030/f200510kfinal.htm#:~:text=%244.7%20million%20prior%20to%202003)
+
+| Use | Observed result |
+|---|---|
+| **Operational review** | The Station rule recorded a review-queue entry after a measured factual risk signal of **1.0**. |
+| **Evaluation** | The automated verdict recorded a mismatch with FinQA. A review of the original report confirmed Mistral's answer for the requested period. |
+| **Technical audit** | The signed RGC record is linked to measurement `74803538-97d4-4411-a326-7b45f2e2ea29`. [Verify the signature and digest](https://api.neomundi.io/v1/rgc/verify/74803538-97d4-4411-a326-7b45f2e2ea29) |
+
+The Mistral run produced 18 measured responses. Twelve generation requests were refused due to rate limiting. This case shows how review can lead back to a source and challenge a reference verdict.
+
+For both financial cases, public verification covers the signed measurement record. The review actions and verdicts are described from the Station ledger. The full campaigns and raw traces are retained in Station.
+
+## MED
+
+[Download the MED evidence bundle](one-measure-three-results.zip) · [Archive checksum](archive.sha256)
 
 **MED · annotated PubMedQA, question 16418930 · 16 December 2026.** The NeoMundi measurement ID is `ea135670-bb2a-46fb-b51c-61aebf2c9cb4`.
 

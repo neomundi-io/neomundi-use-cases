@@ -18,7 +18,7 @@ Explore documented AI use cases, their demos and the evidence available for each
 
 ## Featured example · One measurement, three results
 
-Follow one real Station measurement through a recorded review action, a reference-based verdict and a signed audit record. The example includes four public evidence files and an offline verifier. [Inspect and verify the case](evidence/one-measure-three-results/README.md)
+Three real Station cases link review, evaluation and signed evidence. Start with Apple on Apertus, then explore Dollar General on Mistral and MED on PubMedQA. [Inspect the three cases](evidence/one-measure-three-results/README.md)
 
 ## From a business need to inspectable evidence
 
