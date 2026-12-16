@@ -1,8 +1,10 @@
-# Une mesure, trois résultats
+# Une mesure, trois bénéfices
+
+**Pilotez vos IA. Évaluez leur comportement. Documentez vos audits.**
+
+Ici, nous vous montrons les trois bénéfices d’une même mesure. Commencez par Apple pour suivre une réponse mise en revue, comparer son chiffre au rapport et vérifier la preuve signée.
 
 [English](README.md) · [Apple](#apple) · [Dollar General](#dollar-general) · [MED](#med)
-
-Suivez une réponse IA de sa **mise en revue** à son **verdict d’évaluation** et à sa **pièce d’audit signée**. Dans chaque cas, les trois usages sont liés à la même observation Station, mesurée une fois par NeoMundi.
 
 ## Apple
 

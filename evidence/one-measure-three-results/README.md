@@ -1,8 +1,10 @@
-# One measurement, three results
+# One measurement, three benefits
+
+**Guide your AI operations. Evaluate model behavior. Document your audits.**
+
+Here you can see what one measurement makes possible. Start with Apple to follow a response sent for review, compare its figure with the report, and verify the signed evidence.
 
 [Français](README_FR.md) · [Apple](#apple) · [Dollar General](#dollar-general) · [MED](#med)
-
-Follow an AI response through **operational review**, a **reference-based evaluation** and a **signed audit record**. In each case, the three uses are linked to the same Station observation, measured once by NeoMundi.
 
 ## Apple
 
