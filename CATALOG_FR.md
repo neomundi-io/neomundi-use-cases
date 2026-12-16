@@ -6,6 +6,10 @@
 
 ---
 
+## Exemple public vérifiable
+
+[Une mesure, trois résultats](evidence/one-measure-three-results/README_FR.md) documente une campagne Station réelle sur six questions et fournit un cas partageable avec vérificateur hors ligne. Les identifiants relient une mise en revue, un verdict de référence et un contrat RGC signé. Campagne du **16 décembre 2026**.
+
 ## Index des pilotes
 
 Le statut s’applique uniquement au périmètre documenté. Il ne valide pas globalement la technologie d’un partenaire et n’établit pas une disponibilité en production.

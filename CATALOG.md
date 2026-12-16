@@ -6,6 +6,10 @@
 
 ---
 
+## Public verification example
+
+[One measurement, three results](evidence/one-measure-three-results/README.md) documents a real six-item Station campaign and provides one shareable, independently verifiable case. The case links a recorded review, a reference verdict and a signed RGC by observation and measurement IDs. Campaign date **16 December 2026**.
+
 ## Pilot index
 
 Status applies only to the documented scope. It does not validate a partner technology generally or establish production readiness.
