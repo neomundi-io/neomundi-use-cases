@@ -1,0 +1,18 @@
+{
+  "campaign_date": "2026-12-16",
+  "campaign_id": "une-mesure-trois-usages-v2-ea25da065ba4",
+  "run_id": "une-mesure-trois-usages-med-2026-12-16",
+  "dataset": "pubmedqa-labeled/v1",
+  "item_id": "16418930",
+  "reference_label": "B",
+  "observation_id": "obs-c193ab899b9c47a5fdf97f242e82e6487dbe709433e66fb698a5ddfde2186df2",
+  "request_id": "ea135670-bb2a-46fb-b51c-61aebf2c9cb4",
+  "raw_sha256": "59b330d37016f325250982a45a38a47b74b6f79ff0815d4ca61964abeb2bc0f9",
+  "raw_capture_in_public_package": false,
+  "measurement_attempts_logged": 1,
+  "measurement_version": "3.8.0",
+  "consumer_rule": {
+    "id": "review-on-factual-risk-v1",
+    "threshold": 0.6
+  }
+}

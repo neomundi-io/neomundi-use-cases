@@ -16,6 +16,10 @@ Explorez des cas d’usage documentés, leurs démonstrations et les preuves dis
 
 ---
 
+## Exemple à la une · Une mesure, trois résultats
+
+Suivez une mesure réelle de Station jusqu’à une mise en revue enregistrée, un verdict de référence et une pièce d’audit signée. L’exemple contient quatre fichiers de preuve publics et un vérificateur hors ligne. [Examiner et vérifier le cas](evidence/one-measure-three-results/README_FR.md)
+
 ## Du besoin métier aux preuves examinables
 
 <p align="center">

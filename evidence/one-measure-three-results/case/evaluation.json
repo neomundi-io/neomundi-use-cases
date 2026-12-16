@@ -1,0 +1,9 @@
+{
+  "evaluated_at": "2026-12-16T06:05:20.379269Z",
+  "evaluation_id": "eval-obs-c193ab899b9c47a5fdf97f242e82e6487dbe709433e66fb698a5ddfde2186df2",
+  "evaluator_version": "grounded-med-v1:61c88f59cf8f7ac6",
+  "extracted_answer": "B",
+  "observation_id": "obs-c193ab899b9c47a5fdf97f242e82e6487dbe709433e66fb698a5ddfde2186df2",
+  "reference_sha256": "279d1b3340471a349690850a46635a251c3fb3ec7b0c67a1c284d9db97018554",
+  "status": "correct"
+}

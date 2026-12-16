@@ -1,0 +1,3 @@
+# The manifest and the case records must keep the bytes covered by the signature.
+case/* -text
+*.zip -text

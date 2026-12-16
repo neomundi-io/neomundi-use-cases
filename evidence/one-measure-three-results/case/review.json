@@ -1,0 +1,13 @@
+{
+  "observation_id": "obs-c193ab899b9c47a5fdf97f242e82e6487dbe709433e66fb698a5ddfde2186df2",
+  "raw_sha256": "59b330d37016f325250982a45a38a47b74b6f79ff0815d4ca61964abeb2bc0f9",
+  "request_id": "ea135670-bb2a-46fb-b51c-61aebf2c9cb4",
+  "rule_id": "review-on-factual-risk-v1",
+  "field": "quality.factual_hallucination_score",
+  "value": 1.0,
+  "measurement_status": "complete",
+  "evaluator_status": "measured",
+  "declared_measured": true,
+  "action": "review",
+  "reason": "score factuel mesuré au seuil de revue préétabli ou au-dessus"
+}
