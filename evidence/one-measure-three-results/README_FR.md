@@ -1,10 +1,38 @@
 # Une mesure, trois résultats
 
-[English](README.md) · [Télécharger le dossier](one-measure-three-results.zip) · [Empreinte du ZIP](archive.sha256)
+[English](README.md) · [Apple](#apple) · [Dollar General](#dollar-general) · [MED](#med)
 
-**Une réponse IA est envoyée en revue. Pouvez-vous retrouver le signal qui a déclenché la revue, le verdict d’évaluation et la pièce d’audit qui les relie ?** Dans ce cas réel, NeoMundi a mesuré la réponse une fois. La même mesure est identifiable dans les trois résultats.
+Suivez une réponse IA de sa **mise en revue** à son **verdict d’évaluation** et à sa **pièce d’audit signée**. Dans chaque cas, les trois usages sont liés à la même observation Station, mesurée une fois par NeoMundi.
 
-## Un cas réel dans Station
+## Apple
+
+**Apertus · FinQA · Le bon chiffre, sur la mauvaise ligne.** On demande à l’assistant le montant le plus élevé de la charge d’impôt dans un tableau du rapport annuel d’Apple. Il répond **987 M$**. Le rapport donne **829 M$** pour la charge d’impôt. Les 987 M$ figurent sur la ligne de l’impôt théorique. [Rapport annuel, note 7](https://www.sec.gov/Archives/edgar/data/320193/000110465906084288/a06-25759_210k.htm#:~:text=Computed%20expected%20tax)
+
+| Usage | Résultat observé |
+|---|---|
+| **Pilotage** | Le signal factuel mesuré de **1,0** a atteint le seuil de revue **0,6** fixé pour la démonstration. La règle Station a enregistré la mise en revue. |
+| **Évaluation** | Le verdict de référence est **incorrect**. Les deux lignes du rapport permettent de vérifier l’écart. |
+| **Audit technique** | La pièce RGC signée se rapporte à la mesure `db14f814-4bc5-4845-9ee1-90e3c2598018`. [Vérifier la signature et l’empreinte](https://api.neomundi.io/v1/rgc/verify/db14f814-4bc5-4845-9ee1-90e3c2598018) |
+
+Le passage a produit dix réponses, dix mesures et dix preuves vérifiées. Deux réponses étaient hors du format prévu pour la notation automatique. La règle a orienté les trois réponses classées incorrectes vers la revue, ainsi que quatre réponses correctes.
+
+## Dollar General
+
+**Mistral · FinQA · La référence inclut un montant hors période.** À la question sur les dépréciations de 2003 à 2005, Mistral répond **2,1 M$**. FinQA attend **5,8 M$**. Le rapport d’origine confirme les **2,1 M$** pour la période demandée. Le calcul du benchmark inclut **4,7 M$** antérieurs à 2003. [Rapport annuel, dépréciation des actifs de long terme](https://www.sec.gov/Archives/edgar/data/29534/000002953406000030/f200510kfinal.htm#:~:text=%244.7%20million%20prior%20to%202003)
+
+| Usage | Résultat observé |
+|---|---|
+| **Pilotage** | La règle Station a enregistré la mise en revue après un signal factuel mesuré de **1,0**. |
+| **Évaluation** | Le verdict automatisé a marqué un désaccord avec FinQA. La relecture du rapport a confirmé la réponse de Mistral pour la période demandée. |
+| **Audit technique** | La pièce RGC signée se rapporte à la mesure `74803538-97d4-4411-a326-7b45f2e2ea29`. [Vérifier la signature et l’empreinte](https://api.neomundi.io/v1/rgc/verify/74803538-97d4-4411-a326-7b45f2e2ea29) |
+
+La campagne Mistral a produit 18 réponses mesurées. Douze appels de génération ont été refusés pour limitation de débit. Le cas retenu montre comment la revue permet de remonter à la source pour contester un verdict de référence.
+
+Pour ces deux cas financiers, la vérification publique porte sur le relevé de mesure signé. Les actions de pilotage et les verdicts sont décrits à partir du registre Station. Les campagnes complètes et leurs traces brutes sont conservées dans Station.
+
+## MED
+
+[Télécharger le dossier MED](one-measure-three-results.zip) · [Empreinte du ZIP](archive.sha256)
 
 **MED · PubMedQA annoté, question 16418930 · 16 décembre 2026.** La mesure NeoMundi porte l’identifiant `ea135670-bb2a-46fb-b51c-61aebf2c9cb4`.
 

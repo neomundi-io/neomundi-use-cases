@@ -6,9 +6,9 @@
 
 ---
 
-## Public verification example
+## Verifiable public examples
 
-[One measurement, three results](evidence/one-measure-three-results/README.md) documents a real six-item Station campaign and provides one shareable, independently verifiable case. The case links a recorded review, a reference verdict and a signed RGC by observation and measurement IDs. Campaign date **16 December 2026**.
+[One measurement, three results](evidence/one-measure-three-results/README.md) presents three Station cases from **16 December 2026**. Apple on Apertus and Dollar General on Mistral link to their financial report and signed measurement. The MED bundle for PubMedQA is available with its offline verifier.
 
 ## Pilot index
 

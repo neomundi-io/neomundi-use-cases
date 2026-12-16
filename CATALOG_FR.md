@@ -6,9 +6,9 @@
 
 ---
 
-## Exemple public vérifiable
+## Exemples publics vérifiables
 
-[Une mesure, trois résultats](evidence/one-measure-three-results/README_FR.md) documente une campagne Station réelle sur six questions et fournit un cas partageable avec vérificateur hors ligne. Les identifiants relient une mise en revue, un verdict de référence et un contrat RGC signé. Campagne du **16 décembre 2026**.
+[Une mesure, trois résultats](evidence/one-measure-three-results/README_FR.md) présente trois cas Station du **16 décembre 2026**. Apple sur Apertus et Dollar General sur Mistral renvoient à leur rapport financier et à leur mesure signée. Le dossier MED sur PubMedQA est téléchargeable avec son vérificateur hors ligne.
 
 ## Index des pilotes
 
