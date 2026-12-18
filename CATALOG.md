@@ -8,6 +8,8 @@
 
 ## Verifiable public examples
 
+[Cohere document grounding](evidence/cohere-document-grounding/README.md) shows how to check claims in a reply against supplied documents. The case includes the synthetic corpus, results and REST protocol.
+
 [n8n + NeoMundi, checking booking replies](evidence/n8n-neomundi-reservations/README.md) provides the protocol, synthetic fixtures and twenty measurements from two runs. The archive can be verified offline.
 
 [One measurement, three results](evidence/one-measure-three-results/README.md) presents three Station cases from **16 December 2026**. Apple on Apertus and Dollar General on Mistral link to their financial report and signed measurement. The MED bundle for PubMedQA is available with its offline verifier.

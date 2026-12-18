@@ -8,6 +8,8 @@
 
 ## Exemples publics vérifiables
 
+[Ancrage documentaire Cohere](evidence/cohere-document-grounding/README_FR.md) montre comment contrôler les affirmations d’une réponse face aux documents fournis. Le dossier contient le corpus fictif, les résultats et le protocole REST.
+
 [n8n + NeoMundi, contrôle des réponses de réservation](evidence/n8n-neomundi-reservations/README_FR.md) fournit le protocole, le corpus fictif et les vingt mesures de deux passages. L’archive se vérifie hors ligne.
 
 [Une mesure, trois résultats](evidence/one-measure-three-results/README_FR.md) présente trois cas Station du **16 décembre 2026**. Apple sur Apertus et Dollar General sur Mistral renvoient à leur rapport financier et à leur mesure signée. Le dossier MED sur PubMedQA est téléchargeable avec son vérificateur hors ligne.
