@@ -69,6 +69,7 @@ The cases below keep **measurement**, **evidence** and **downstream decisions** 
 
 | Documented application | Evidence and scope | Source |
 | --- | --- | --- |
+| **n8n + NeoMundi** | On ten synthetic bookings, inspecting customer replies adds four detections and one false alert to the receipt check. Alert decisions match across two runs. | [Results and reproducible protocol](evidence/n8n-neomundi-reservations/README.md) |
 | **AI Business / Express Test Purchase** · **E2 — Controlled** | Three controlled agent test-purchase runs, including clean and deliberately defective receipt evidence. **Synthetic conditions**; no insurance or underwriting outcome. | [Controlled evidence](https://github.com/neomundi-io/use-case-aibusiness-runtime-conformity) |
 | **Sergei Ponomarev / AI Business** · **E0 — Ongoing** | Independent runtime measurements support the separate promise/dialogue/journal comparison. Series: **6 Nov–5 Dec 2026**. Results and model identities **not yet publicly released**. | [Public protocol](https://github.com/sergeiperm81-ux/ai-test-purchase) |
 

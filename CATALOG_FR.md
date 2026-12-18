@@ -8,6 +8,8 @@
 
 ## Exemples publics vérifiables
 
+[n8n + NeoMundi, contrôle des réponses de réservation](evidence/n8n-neomundi-reservations/README_FR.md) fournit le protocole, le corpus fictif et les vingt mesures de deux passages. L’archive se vérifie hors ligne.
+
 [Une mesure, trois résultats](evidence/one-measure-three-results/README_FR.md) présente trois cas Station du **16 décembre 2026**. Apple sur Apertus et Dollar General sur Mistral renvoient à leur rapport financier et à leur mesure signée. Le dossier MED sur PubMedQA est téléchargeable avec son vérificateur hors ligne.
 
 ## Index des pilotes

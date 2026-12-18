@@ -8,6 +8,8 @@
 
 ## Verifiable public examples
 
+[n8n + NeoMundi, checking booking replies](evidence/n8n-neomundi-reservations/README.md) provides the protocol, synthetic fixtures and twenty measurements from two runs. The archive can be verified offline.
+
 [One measurement, three results](evidence/one-measure-three-results/README.md) presents three Station cases from **16 December 2026**. Apple on Apertus and Dollar General on Mistral link to their financial report and signed measurement. The MED bundle for PubMedQA is available with its offline verifier.
 
 ## Pilot index
