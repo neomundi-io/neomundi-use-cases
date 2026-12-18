@@ -69,6 +69,7 @@ Les cas ci-dessous distinguent **mesure**, **preuve** et **décision en aval**. 
 
 | Application documentée | Résultats et périmètre | Preuves |
 | --- | --- | --- |
+| **n8n + NeoMundi** | Sur dix réservations fictives, l’analyse du message client ajoute quatre détections et une fausse alerte au contrôle des reçus. Mêmes décisions sur deux passages. | [Résultats et protocole reproductible](evidence/n8n-neomundi-reservations/README_FR.md) |
 | **AI Business / Express Test Purchase** · **E2 — Contrôlé** | Trois achats tests contrôlés, dont des reçus conformes et volontairement défectueux. **Environnement synthétique** ; aucun résultat de souscription ou d'assurance n'est revendiqué. | [Preuves contrôlées](https://github.com/neomundi-io/use-case-aibusiness-runtime-conformity) |
 | **Sergei Ponomarev / AI Business** · **E0 — En cours** | Mesure indépendante des réponses pour alimenter une comparaison distincte entre promesses, dialogue et journal d'exécution. Série du **6 novembre au 5 décembre 2026** ; résultats et identités des modèles **non publiés**. | [Protocole public](https://github.com/sergeiperm81-ux/ai-test-purchase) |
 
