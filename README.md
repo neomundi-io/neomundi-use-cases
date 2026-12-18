@@ -124,6 +124,7 @@ The cases below keep **measurement**, **evidence** and **downstream decisions** 
 
 | Documented application | Evidence and scope | Source |
 | --- | --- | --- |
+| **Cohere document grounding** | On eight synthetic replies, the judge identifies five claims that contradict their source and cites the expected article for the three supported replies. | [Case, results and protocol](evidence/cohere-document-grounding/README.md) |
 | **Kabbalah App / RAG Test Bench** · **E3 — Bounded** | **60 instrumented generations per round**; partner-reported alerts changed from **45/60 to 1/60** after a correction. **Harness, scoring maps and raw data remain private**. | [Public evidence summary](evidence/kabbalah-app-rag/README.md) |
 
 **Business value →** Document observable changes instead of relying on impressions.

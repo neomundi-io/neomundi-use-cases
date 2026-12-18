@@ -124,6 +124,7 @@ Les cas ci-dessous distinguent **mesure**, **preuve** et **décision en aval**. 
 
 | Application documentée | Résultats et périmètre | Preuves |
 | --- | --- | --- |
+| **Ancrage documentaire Cohere** | Sur huit réponses fictives, le juge relève cinq affirmations contraires à leur source et rattache les trois réponses correctes au passage attendu. | [Cas, résultats et protocole](evidence/cohere-document-grounding/README_FR.md) |
 | **Kabbalah App / RAG Test Bench** · **E3 — Borné** | **60 générations instrumentées par manche** ; alertes rapportées passant de **45/60 à 1/60** après correction. **Banc d'essai, données brutes et correspondances de notation privés**. | [Synthèse publique](evidence/kabbalah-app-rag/README_FR.md) |
 
 **Valeur métier →** Documenter les changements observés plutôt que se fier aux impressions.

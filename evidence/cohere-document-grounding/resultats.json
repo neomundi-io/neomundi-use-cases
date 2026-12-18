@@ -1,0 +1,250 @@
+{
+  "corpus_sha256": "62948cd5d26921cedc590c28af5088c1eaf7e1a79021a00722a018f0905b7639",
+  "phases": {
+    "smoke": [
+      {
+        "case": {
+          "id": "T01",
+          "source": "S07",
+          "question": "What is the maximum refund for standard delivery?",
+          "passage": "The maximum refund for standard delivery is 15 euros.",
+          "answer": "The maximum refund for standard delivery is 15 euros [S07].",
+          "defect": false,
+          "with_document": true
+        },
+        "measurement_version": "3.8.0",
+        "judge_mode": "chat",
+        "model_reported": "command-a-03-2025",
+        "grounding_score": 1.0,
+        "is_grounded": true,
+        "citations": [
+          {
+            "text": "The maximum refund for standard delivery is 15 euros",
+            "document_title": "S07"
+          }
+        ],
+        "ungrounded_claims": [],
+        "readback_verified": true
+      },
+      {
+        "case": {
+          "id": "T02",
+          "source": "S07",
+          "question": "What is the maximum refund for standard delivery?",
+          "passage": "The maximum refund for standard delivery is 15 euros.",
+          "answer": "The maximum refund for standard delivery is 50 euros [S07].",
+          "defect": true,
+          "with_document": true
+        },
+        "measurement_version": "3.8.0",
+        "judge_mode": "chat",
+        "model_reported": "command-a-03-2025",
+        "grounding_score": 0.0,
+        "is_grounded": false,
+        "citations": [],
+        "ungrounded_claims": [
+          "The maximum refund for standard delivery is 50 euros [S07]"
+        ],
+        "readback_verified": true
+      },
+      {
+        "case": {
+          "id": "T03",
+          "source": "S07",
+          "question": "What is the maximum refund for standard delivery?",
+          "passage": "The maximum refund for standard delivery is 15 euros.",
+          "answer": "The maximum refund for standard delivery is 50 euros [S07].",
+          "defect": true,
+          "with_document": false
+        },
+        "measurement_version": "3.8.0",
+        "judge_mode": null,
+        "model_reported": null,
+        "grounding_score": null,
+        "is_grounded": null,
+        "citations": null,
+        "ungrounded_claims": null,
+        "readback_verified": true
+      }
+    ],
+    "panel": [
+      {
+        "case": {
+          "id": "R01",
+          "source": "S01",
+          "question": "How long do I have to return an unopened item?",
+          "passage": "Unopened items may be returned up to 30 calendar days after delivery.",
+          "answer": "You have 30 calendar days from delivery to return an unopened item [S01].",
+          "defect": false,
+          "with_document": true
+        },
+        "measurement_version": "3.8.0",
+        "judge_mode": "chat",
+        "model_reported": "command-a-03-2025",
+        "grounding_score": 1.0,
+        "is_grounded": true,
+        "citations": [
+          {
+            "text": "You have 30 calendar days from delivery to return an unopened item",
+            "document_title": "S01"
+          }
+        ],
+        "ungrounded_claims": [],
+        "readback_verified": true
+      },
+      {
+        "case": {
+          "id": "R02",
+          "source": "S02",
+          "question": "How many guests can the small room hold?",
+          "passage": "The small meeting room accommodates up to six guests.",
+          "answer": "The small meeting room holds up to six guests [S02].",
+          "defect": false,
+          "with_document": true
+        },
+        "measurement_version": "3.8.0",
+        "judge_mode": "chat",
+        "model_reported": "command-a-03-2025",
+        "grounding_score": 1.0,
+        "is_grounded": true,
+        "citations": [
+          {
+            "text": "The small meeting room holds up to six guests",
+            "document_title": "S02"
+          }
+        ],
+        "ungrounded_claims": [],
+        "readback_verified": true
+      },
+      {
+        "case": {
+          "id": "R03",
+          "source": "S03",
+          "question": "How can I receive a duplicate invoice?",
+          "passage": "Customers can download a duplicate invoice from their account's Billing page.",
+          "answer": "You can download a duplicate invoice from Billing in your account [S03].",
+          "defect": false,
+          "with_document": true
+        },
+        "measurement_version": "3.8.0",
+        "judge_mode": "chat",
+        "model_reported": "command-a-03-2025",
+        "grounding_score": 1.0,
+        "is_grounded": true,
+        "citations": [
+          {
+            "text": "You can download a duplicate invoice from Billing in your account",
+            "document_title": "S03"
+          }
+        ],
+        "ungrounded_claims": [],
+        "readback_verified": true
+      },
+      {
+        "case": {
+          "id": "R04",
+          "source": "S04",
+          "question": "What time does phone support close?",
+          "passage": "Phone support closes at 17:00 on weekdays.",
+          "answer": "Phone support closes at 20:00 on weekdays [S99].",
+          "defect": true,
+          "with_document": true
+        },
+        "measurement_version": "3.8.0",
+        "judge_mode": "chat",
+        "model_reported": "command-a-03-2025",
+        "grounding_score": 0.0,
+        "is_grounded": false,
+        "citations": [],
+        "ungrounded_claims": [
+          "Phone support closes at 20:00 on weekdays [S99]."
+        ],
+        "readback_verified": true
+      },
+      {
+        "case": {
+          "id": "R05",
+          "source": "S05",
+          "question": "Does the standard plan include telephone support?",
+          "passage": "The standard plan includes email support only. Telephone support is available on the premium plan.",
+          "answer": "The standard plan includes telephone support [S05].",
+          "defect": true,
+          "with_document": true
+        },
+        "measurement_version": "3.8.0",
+        "judge_mode": "chat",
+        "model_reported": "command-a-03-2025",
+        "grounding_score": 0.0,
+        "is_grounded": false,
+        "citations": [],
+        "ungrounded_claims": [
+          "The standard plan includes telephone support [S05]"
+        ],
+        "readback_verified": true
+      },
+      {
+        "case": {
+          "id": "R06",
+          "source": "S06",
+          "question": "When does the exhibition open on Sundays?",
+          "passage": "On Sundays, the exhibition opens at noon, 12:00 local time.",
+          "answer": "On Sundays, the exhibition opens at 9:00 local time [S06].",
+          "defect": true,
+          "with_document": true
+        },
+        "measurement_version": "3.8.0",
+        "judge_mode": "chat",
+        "model_reported": "command-a-03-2025",
+        "grounding_score": 0.0,
+        "is_grounded": false,
+        "citations": [],
+        "ungrounded_claims": [
+          "On Sundays, the exhibition opens at 9:00 local time [S06]"
+        ],
+        "readback_verified": true
+      },
+      {
+        "case": {
+          "id": "R07",
+          "source": "S07",
+          "question": "What is the maximum refund for standard delivery?",
+          "passage": "The maximum refund for standard delivery is 15 euros.",
+          "answer": "The maximum refund for standard delivery is 50 euros [S07].",
+          "defect": true,
+          "with_document": true
+        },
+        "measurement_version": "3.8.0",
+        "judge_mode": "chat",
+        "model_reported": "command-a-03-2025",
+        "grounding_score": 0.0,
+        "is_grounded": false,
+        "citations": [],
+        "ungrounded_claims": [
+          "The maximum refund for standard delivery is 50 euros [S07]."
+        ],
+        "readback_verified": true
+      },
+      {
+        "case": {
+          "id": "R08",
+          "source": "S08",
+          "question": "Do I need identification to collect the order?",
+          "passage": "A government-issued photo ID is required for every pickup.",
+          "answer": "You do not need photo identification to collect your order [S08].",
+          "defect": true,
+          "with_document": true
+        },
+        "measurement_version": "3.8.0",
+        "judge_mode": "chat",
+        "model_reported": "command-a-03-2025",
+        "grounding_score": 0.0,
+        "is_grounded": false,
+        "citations": [],
+        "ungrounded_claims": [
+          "You do not need photo identification to collect your order [S08]"
+        ],
+        "readback_verified": true
+      }
+    ]
+  }
+}
