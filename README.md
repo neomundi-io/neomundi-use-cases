@@ -20,6 +20,10 @@ Explore documented AI use cases, their demos and the evidence available for each
 
 Three real Station cases link review, evaluation and signed evidence. Start with Apple on Apertus, then explore Dollar General on Mistral and MED on PubMedQA. [Inspect the three cases](evidence/one-measure-three-results/README.md)
 
+## NeoMundi and Datadog · A factual detection case
+
+Six answers on one fictional refund contract show which errors each evaluator flagged and how it explained them. [Read the comparison and download the cases](evidence/neomundi-datadog-factual-detection/README.md).
+
 ## From a business need to inspectable evidence
 
 <p align="center">

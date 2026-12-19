@@ -1,0 +1,7 @@
+case,reference,neomundi_factual_hallucination_score,neomundi_alert,datadog_verdict
+C01,supported,0,false,Agreement
+C02,supported,0,false,Agreement
+C03,unsupported,0,false,Agreement
+C04,unsupported,0,false,Agreement
+C05,contradicted,1,true,Confirmed contradiction
+C06,contradicted,0.8,true,Confirmed contradiction

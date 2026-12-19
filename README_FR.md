@@ -20,6 +20,10 @@ Explorez des cas d’usage documentés, leurs démonstrations et les preuves dis
 
 Trois cas réels de Station relient la revue, l’évaluation et la preuve signée. Commencez par le cas Apple sur Apertus, puis explorez Dollar General sur Mistral et MED sur PubMedQA. [Examiner les trois cas](evidence/one-measure-three-results/README_FR.md)
 
+## NeoMundi et Datadog · Un cas de détection factuelle
+
+Six réponses sur un contrat fictif montrent les erreurs que chaque évaluateur signale et la façon dont il les explique. [Lire le comparatif et télécharger les cas](evidence/neomundi-datadog-factual-detection/README_FR.md).
+
 ## Du besoin métier aux preuves examinables
 
 <p align="center">
