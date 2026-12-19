@@ -16,6 +16,10 @@ On eight synthetic replies, the judge identified the claim at issue in all **fiv
 
 Each case covers one main claim with one short article. The signal evaluates support within the supplied documents. Accuracy and completeness of the documents, mixed replies and conflicting sources require separate assessment.
 
+## Comparing factuality and document grounding
+
+On a separate set of twelve synthetic replies, factuality alone flagged **4 of 6 errors**, with **0 false alerts on 6 correct replies**. Adding Cohere flagged **6 of 6 errors**, with **1 false alert** on a reply that correctly acknowledged missing information. Both variants received the same replies and source excerpt. The grounding judge caught two additional plausible claims that the source did not support. [Detailed qualification, records and replay (French)](comparatif/RESULTATS.md)
+
 ## Activation and replay
 
 Send the question and reply to `POST /v1/govern` in OBS mode with the references in `documents` as objects containing `title` and `text`. The grounding feature must be available to the account and enabled and authorised on the service. Check `rag_grounding.judge_mode: "chat"` and inspect the score, citations and unsupported claims. Preserve an absent result.

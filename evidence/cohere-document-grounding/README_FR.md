@@ -18,6 +18,10 @@ Sur huit réponses fictives, le juge a identifié l’affirmation en cause dans 
 
 Chaque cas porte sur une affirmation principale et un seul article court. Le signal évalue l’appui dans les documents fournis. La véracité et l’exhaustivité de ces documents, les réponses mixtes et les désaccords entre sources demandent des vérifications distinctes.
 
+## Comparer le juge de factualité et le juge documentaire
+
+Sur un corpus distinct de douze réponses fictives, le juge de factualité a signalé **4 erreurs sur 6**, avec **0 fausse alerte sur 6 réponses correctes**. En ajoutant Cohere, le contrôle a signalé **6 erreurs sur 6**, avec **1 fausse alerte** sur une réponse qui reconnaissait correctement l’absence d’information. Les deux variantes recevaient les mêmes réponses et le même extrait. Cohere a ajouté la détection de deux affirmations plausibles sans appui. [Qualification détaillée, mesures et rejeu](comparatif/RESULTATS.md)
+
 ## Activer et reproduire
 
 Avec un compte disposant de la fonction d’ancrage documentaire, envoyer à `POST /v1/govern` une interaction en mode `OBS`. Mettre la question dans `llm_prompt`, la réponse dans `llm_response` et les sources dans `documents`. Chaque document contient `title` et `text`. Le serveur doit disposer du juge activé et autorisé. Vérifier `rag_grounding.judge_mode: "chat"`, puis lire `grounding_score`, `citations` et `ungrounded_claims`. Conserver un résultat absent comme absent.
