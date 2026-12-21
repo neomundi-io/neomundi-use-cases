@@ -10,7 +10,7 @@
 
 [Cohere document grounding](evidence/cohere-document-grounding/README.md) shows how to check claims in a reply against supplied documents. The case includes the synthetic corpus, results and REST protocol.
 
-[n8n + NeoMundi, checking booking replies](evidence/n8n-neomundi-reservations/README.md) provides the protocol, synthetic fixtures and twenty measurements from two runs. The archive can be verified offline.
+[n8n + NeoMundi: results, runtime and pilot guide](evidence/n8n/README.md) brings together the booking check (four additional detections and one additional false alert on ten synthetic cases, with decisions repeated across two runs), runtime capabilities and their limits. The 1,260-turn runtime campaign does not demonstrate intervention efficacy. [The booking protocol and archive](evidence/n8n-neomundi-reservations/README.md) remain the source of those twenty measurements.
 
 [One measurement, three results](evidence/one-measure-three-results/README.md) presents three Station cases from **16 December 2026**. Apple on Apertus and Dollar General on Mistral link to their financial report and signed measurement. The MED bundle for PubMedQA is available with its offline verifier.
 

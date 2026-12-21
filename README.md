@@ -16,6 +16,12 @@ Explore documented AI use cases, their demos and the evidence available for each
 
 ---
 
+## n8n: checked replies, traceable actions
+
+On ten synthetic bookings, inspecting the reply adds **four detections and one false alert** to the receipt check, across two runs. Runtime measurement can also support stopping or rerouting a treatment; intervention efficacy remains unestablished.
+
+**[n8n results, limitations and pilot guide](evidence/n8n/README.md)**
+
 ## Featured example · One measurement, three results
 
 Three real Station cases link review, evaluation and signed evidence. Start with Apple on Apertus, then explore Dollar General on Mistral and MED on PubMedQA. [Inspect the three cases](evidence/one-measure-three-results/README.md)
