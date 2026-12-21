@@ -16,6 +16,12 @@ Explorez des cas d’usage documentés, leurs démonstrations et les preuves dis
 
 ---
 
+## n8n : des réponses contrôlées, des actions traçables
+
+Sur dix réservations fictives, l’analyse du message client ajoute **quatre détections et une fausse alerte** au contrôle du reçu, sur deux passages. La mesure runtime permet aussi d’interrompre ou de réorienter un traitement ; son efficacité reste à démontrer.
+
+**[Résultats n8n, limites et préparation d’un pilote](evidence/n8n/README_FR.md)**
+
 ## Exemple à la une · Une mesure, trois résultats
 
 Trois cas réels de Station relient la revue, l’évaluation et la preuve signée. Commencez par le cas Apple sur Apertus, puis explorez Dollar General sur Mistral et MED sur PubMedQA. [Examiner les trois cas](evidence/one-measure-three-results/README_FR.md)
