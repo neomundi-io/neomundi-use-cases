@@ -2,184 +2,48 @@
 
 [![English](https://img.shields.io/badge/EN-English-2563eb?style=flat-square)](README.md) · [![Français](https://img.shields.io/badge/FR-Fran%C3%A7ais-2563eb?style=flat-square)](README_FR.md)
 
-# AI use cases. Real questions. Documented evidence.
+# NeoMundi use cases
 
-Explore documented AI use cases, their demos and the evidence available for each.
-
-[![Explore the NeoMundi demos](https://img.shields.io/static/v1?label=Use%20cases&message=Explore%20live%20demos&color=1d4ed8&style=flat)](#explore-8-ai-needs--choose-a-live-demo)
-
-[Documented use cases](#documented-use-cases--problems-evidence-demos) · [Evidence verifier repository](https://github.com/neomundi-io/neomundi-evidence-gateway)
-
-[Try the API · 500 free observations](https://controltower.neomundi.io/welcome)
+An agent can confirm a booking that never reached the reservation system. Pick an example to compare the answer with the available records and see which conclusions they support.
 
 </div>
 
----
+<a id="ai-use-cases-real-questions-documented-evidence"></a>
+<a id="n8n-checked-replies-traceable-actions"></a>
+<a id="featured-example--one-measurement-three-results"></a>
 
-## n8n: checked replies, traceable actions
+## Which result do you want to check?
 
-On ten synthetic bookings, inspecting the reply adds **four detections and one false alert** to the receipt check, across two runs. Runtime measurement can also support stopping or rerouting a treatment; intervention efficacy remains unestablished.
+| Question | What you can inspect |
+| --- | --- |
+| **n8n** · Does the reply match the booking system? | [Ten simulated reservations](evidence/n8n/README.md) · Checking the message caught four more discrepancies and added one false alert compared with checking receipts alone. |
+| **Chatbot** · Does the answer match the cited policy? | [Eight replies](evidence/cohere-document-grounding/README.md) · Look up the refund amount in the original article. |
+| **Evaluation** · How can a correct figure produce a wrong answer? | [Apple, Apertus and FinQA](evidence/one-measure-three-results/README.md#apple) · Find the row that answers the question. |
+| **Audit** · What can I share with an independent reviewer? | [248 recorded observations](https://dossier.neomundi.io/evidence-packs/#downloads) · Download the archive, attestation and reports. |
 
-**[n8n results, limitations and pilot guide](evidence/n8n/README.md)**
+[See all three evaluations](evidence/one-measure-three-results/README.md) · [Review pilots and limits](CATALOG.md) · [Try 500 free observations](https://controltower.neomundi.io/welcome)
 
-## Featured example · One measurement, three results
+<a id="from-a-business-need-to-inspectable-evidence"></a>
+<a id="explore-8-ai-needs--choose-a-live-demo"></a>
+<a id="documented-use-cases--problems-evidence-demos"></a>
 
-Three real Station cases link review, evaluation and signed evidence. Start with Apple on Apertus, then explore Dollar General on Mistral and MED on PubMedQA. [Inspect the three cases](evidence/one-measure-three-results/README.md)
+## Case notes
 
-## From a business need to inspectable evidence
+Seven demos illustrate business scenarios. The case notes document each pilot’s protocol, findings and limits. The evidence pack lets you check signatures. All 30 requirements examined need additional evidence before a reviewer can reach a compliance decision.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/neomundi-io/neomundi-use-cases/main/assets/use-cases-journey-en-dark.svg">
-    <img alt="Use case journey: choose a business need, explore a live product demo, examine the documented evidence and its limits, then access technical protocols and resources." src="https://raw.githubusercontent.com/neomundi-io/neomundi-use-cases/main/assets/use-cases-journey-en-light.svg" width="100%">
-  </picture>
-</p>
-
-**Demos show product scenarios. Pilot evidence is documented separately.** Each case below links to relevant demonstrations and, when available, the source records that support its claims.
-
----
-
-## Explore 8 AI needs — choose a live demo
-
-
-
-Start with the problem your team needs to solve. Each link opens a published NeoMundi demonstration; the detailed cases below distinguish **illustrative demos** from **documented pilot evidence**.
-
-| Your small need | What you want to know | Explore |
+| Scenario | Demo | Case notes |
 | --- | --- | --- |
-| **01 · AI agent audit** | Did an agent do what it claimed? | [Live demo 5 — agent actions](https://neomundi.io/demo-5/) |
-| **02 · Agent execution control** | What can observations tell a downstream gatekeeper? | [Live demo 4 — agent in action](https://neomundi.io/demo-4/) |
-| **03 · Evidence & audit** | Can someone else inspect what happened? | [Live demo — evidence journey](https://neomundi.io/demo/) |
-| **04 · RAG quality** | What changes when an assistant is evaluated? | [Live demo 6 — RAG assistant](https://neomundi.io/demo-6/) |
-| **05 · Healthcare AI** | What can be examined in a sensitive AI scenario? | [Live demo 3 — healthcare](https://neomundi.io/demo-3/) |
-| **06 · Model comparison** | How can you compare AI model responses? | [Live demo 2 — model comparison](https://neomundi.io/demo-2/) |
-| **07 · Conflicting answers** | What happens when two answers disagree? | [Live demo 7 — opposite answers](https://neomundi.io/demo-7/) |
-| **08 · EU AI Act evidence dossier** | What does a structured evidence dossier actually contain — and what does it not establish? | [**EU AI Act Evidence Pack — download and verify it**](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) |
-
-**Explore a need → inspect the demonstration → open the underlying documentation.** Live demos are product illustrations, not additional pilot results.
-
-⚠ **Need 08 is different in kind, and that is the point.** The other seven open a product illustration. Need 08 opens a **real pack of 248 instrumented observations**, downloadable, with a published SHA-256 manifest and keyless per-observation verification. 🔴 It remains a **demonstration pack, not a client offer**, it carries **no compliance verdict**, and in that dossier **0 of 30 requirements are fully documented by measurement**. The [demonstration](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/) states all of it.
-
----
-
-## Documented use cases — problems, evidence, demos
-
-The cases below keep **measurement**, **evidence** and **downstream decisions** distinct. Pilot work is not a commercial customer reference; published evidence has the scope stated in each source.
-
-## 01 — AI AGENT AUDIT
-
-### How do you audit an AI agent's actions?
-
-> **Business challenge**  
-> A business-facing agent makes commitments or reports actions. How can you compare its statements with recorded operations?
-
-| Documented application | Evidence and scope | Source |
-| --- | --- | --- |
-| **n8n + NeoMundi** | On ten synthetic bookings, inspecting customer replies adds four detections and one false alert to the receipt check. Alert decisions match across two runs. | [Results and reproducible protocol](evidence/n8n-neomundi-reservations/README.md) |
-| **AI Business / Express Test Purchase** · **E2 — Controlled** | Three controlled agent test-purchase runs, including clean and deliberately defective receipt evidence. **Synthetic conditions**; no insurance or underwriting outcome. | [Controlled evidence](https://github.com/neomundi-io/use-case-aibusiness-runtime-conformity) |
-| **Sergei Ponomarev / AI Business** · **E0 — Ongoing** | Independent runtime measurements support the separate promise/dialogue/journal comparison. Series: **6 Nov–5 Dec 2026**. Results and model identities **not yet publicly released**. | [Public protocol](https://github.com/sergeiperm81-ux/ai-test-purchase) |
-
-**Business value →** Trace observations separately from the authority that decides whether an agent did what it claimed.
-
-**[Explore live demo 5 — proving what an AI agent did](https://neomundi.io/demo-5/)** · Product demonstration; pilot proof remains in the sources above.
-
----
-
-## 02 — AGENT EXECUTION CONTROL
-
-### How do you control agent execution without confusing measurement and permission?
-
-> **Business challenge**  
-> A system needs observations to inform policy, but measurements must not become unauthorized execution decisions.
-
-| Documented application | Evidence and scope | Source |
-| --- | --- | --- |
-| **OASSE / FAM / Gatekeeper** · **E3 — Bounded** | Controlled campaigns of **1,000 and 60 requests**, separating measurement, deterministic policy and downstream handling. Historical **ALLOW/FLAG** values are measurement classifications, **not execution permissions**. | [Study](https://github.com/neomundi-io/use-case-oasse-runtime-governance) |
-| **ManChine / RGE-01, REB-01, RiCo-01** · **E1 — Documented** | Public architecture for pre-action admissibility, execution boundaries and continuity; **complete machine-to-machine validation is pending**. | [Architecture](https://github.com/neomundi-io/use-case-rico-observation-to-admissibility) |
-
-**Business value →** Keep the measurement, policy and operational authorities explicit and separate.
-
-**[Explore live demo 4 — measuring an agent in action](https://neomundi.io/demo-4/)** · A demonstration of an agent workflow, not a verification of every downstream action.
-
----
-
-## 03 — EVIDENCE & AUDIT
-
-### How do you reconstruct and verify evidence after an AI interaction?
-
-> **Business challenge**  
-> A disputed answer or audit requires inspectable records rather than an unverifiable account of the interaction.
-
-| Documented application | Evidence and scope | Source |
-| --- | --- | --- |
-| **FactNotebook** · **E3 — Bounded** | Five instrumented **PubMedQA** cases were reconstructed by the partner from runtime exports. **Reconstruction engine not public**; no medical truth established. | [NeoMundi pilot](https://github.com/neomundi-io/use-case-factnotebook-pubmedqa) · [Partner reconstruction](https://github.com/factnotebook/public-reconstructions/tree/main/FN-NEOMUNDI-CTPUBMEDQA-001) |
-| **Mark Mocnaj / Project Petunia × Judicator (OGS)** · **E2 — Synthetic** | Five synthetic governance-object interoperability payloads and payload-bound receipts; internal deterministic replay reproduced all five classifications. **No external action authorized; no real NeoMundi production measurement**. | [Interoperability study](https://github.com/UmjetnaInteligencija/ogs-neomundi-public-interoperability-pilot) |
-
-**Business value →** Test what evidence can actually support, with integrity and source boundaries clearly documented.
-
-**[Explore the NeoMundi evidence demonstration](https://neomundi.io/demo/)** · The published pilot links above remain the evidence references.
-
----
-
-## 04 — RAG QUALITY
-
-### How do you assess whether an AI assistant improved?
-
-> **Business challenge**  
-> A RAG assistant is corrected. How do you compare observable outcomes under a defined test protocol?
-
-| Documented application | Evidence and scope | Source |
-| --- | --- | --- |
-| **Cohere document grounding** | On eight synthetic replies, the judge identifies five claims that contradict their source and cites the expected article for the three supported replies. | [Case, results and protocol](evidence/cohere-document-grounding/README.md) |
-| **Kabbalah App / RAG Test Bench** · **E3 — Bounded** | **60 instrumented generations per round**; partner-reported alerts changed from **45/60 to 1/60** after a correction. **Harness, scoring maps and raw data remain private**. | [Public evidence summary](evidence/kabbalah-app-rag/README.md) |
-
-**Business value →** Document observable changes instead of relying on impressions.
-
-**[Explore live demo 6 — measuring a RAG assistant](https://neomundi.io/demo-6/)** · Illustrative product demonstration, separate from the Kabbalah App results.
-
----
-
-## 05 — HEALTHCARE AI
-
-### How can you examine AI behaviour in a sensitive domain?
-
-**Small need →** Review an AI response with explicit measurement and evidence context instead of relying on an unsupported quality claim.
-
-**NeoMundi approach →** Instrument the interaction, inspect behavioural signals and preserve the technical record for review.
-
-**[Explore live demo 3 — measuring healthcare AI](https://neomundi.io/demo-3/)** · NeoMundi product demonstration.
-
-**Related documented evidence →** [FactNotebook / PubMedQA pilot](https://github.com/neomundi-io/use-case-factnotebook-pubmedqa). This is a separate pilot, not a claim about the demo or medical accuracy.
-
----
-
-## 06 — MODEL COMPARISON
-
-### Which differences can you document between AI model responses?
-
-**Small need →** Compare responses while keeping the measurement conditions visible.
-
-**NeoMundi approach →** Record observations, inspect the available signals and make the comparison context explicit.
-
-**[Explore live demo 2 — AI model comparison](https://neomundi.io/demo-2/)** · NeoMundi product demonstration, not a published comparative benchmark.
-
----
-
-## 07 — CONFLICTING ANSWERS
-
-### What do you do when two AI answers disagree?
-
-**Small need →** Examine contradictory outputs without treating a score as proof of factual truth.
-
-**NeoMundi approach →** Present the observations and the available measurement evidence so a reviewer can inspect the conflict.
-
-**[Explore live demo 7 — two opposite answers, one verdict](https://neomundi.io/demo-7/)** · Illustrative product scenario; any verdict displayed belongs to the demonstrated context.
-
----
+| <a id="01--ai-agent-audit"></a><a id="how-do-you-audit-an-ai-agents-actions"></a>Agent actions | [Open demo](https://neomundi.io/demo-5/) | [Read notes](SCENARIOS.md#01--ai-agent-audit) |
+| <a id="02--agent-execution-control"></a><a id="how-do-you-control-agent-execution-without-confusing-measurement-and-permission"></a>Execution control | [Open demo](https://neomundi.io/demo-4/) | [Read notes](SCENARIOS.md#02--agent-execution-control) |
+| <a id="03--evidence--audit"></a><a id="how-do-you-reconstruct-and-verify-evidence-after-an-ai-interaction"></a>Evidence and audit | [Open demo](https://neomundi.io/demo/) | [Read notes](SCENARIOS.md#03--evidence--audit) |
+| <a id="04--rag-quality"></a><a id="how-do-you-assess-whether-an-ai-assistant-improved"></a>Chatbot quality | [Open demo](https://neomundi.io/demo-6/) | [Read notes](SCENARIOS.md#04--rag-quality) |
+| <a id="05--healthcare-ai"></a><a id="how-can-you-examine-ai-behaviour-in-a-sensitive-domain"></a>Healthcare | [Open demo](https://neomundi.io/demo-3/) | [Read notes](SCENARIOS.md#05--healthcare-ai) |
+| <a id="06--model-comparison"></a><a id="which-differences-can-you-document-between-ai-model-responses"></a>Model comparison | [Open demo](https://neomundi.io/demo-2/) | [Read notes](SCENARIOS.md#06--model-comparison) |
+| <a id="07--conflicting-answers"></a><a id="what-do-you-do-when-two-ai-answers-disagree"></a>Conflicting answers | [Open demo](https://neomundi.io/demo-7/) | [Read notes](SCENARIOS.md#07--conflicting-answers) |
 
 ## Explore more — technical depth and independent reviews
 
-[Infrastructure and programme support](https://github.com/neomundi-io#infrastructure-and-programme-support).
+[Infrastructure and programme support](CATALOG.md#infrastructure--program-support).
 
 | Resource | Explore |
 | --- | --- |
@@ -189,14 +53,14 @@ The cases below keep **measurement**, **evidence** and **downstream decisions** 
 | **Independent reviews** | [Technical catalogue — reviews](CATALOG.md#independent-evidence-reviews) |
 | **All live demos** | [NeoMundi demo hub](https://neomundi.io/demo/) |
 
-**Legacy review anchors** (kept for existing external links):
+**Independent reviews**
 
 - <a id="mark-mocnaj--project-petunia--judicator-ogs"></a>[Mark Mocnaj — Project Petunia × Judicator (OGS)](CATALOG.md#mark-mocnaj--project-petunia--judicator-ogs)
 - <a id="dennis-christie--asin-hhc--cp8"></a>[Dennis Christie — ASIN-HHC / CP8](CATALOG.md#dennis-christie--asin-hhc--cp8)
 - <a id="pradeep-kumar--independent-evidence-review"></a>[Pradeep Kumar — AI Systems Architect & STANAIC Fellow](CATALOG.md#pradeep-kumar--ai-systems-architect--stanaic-fellow)
 - <a id="olusanya-timothy--conformance-corpus-and-cli-verification-contract"></a>[Olusanya Timothy — Conformance corpus and CLI verification contract](CATALOG.md#olusanya-timothy--conformance-corpus-and-cli-verification-contract)
 
-The documented cases are **bounded demonstrations and research pilots**, not certifications or proof of regulatory compliance. The live demos illustrate product workflows; review each source for its conditions.
+Each pilot reports findings within the limits of its published protocol.
 
 ---
 
