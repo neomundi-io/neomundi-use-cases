@@ -20,6 +20,7 @@ An agent can confirm a booking that never reached the reservation system. Pick a
 | **Chatbot** · Does the answer match the cited policy? | [Eight replies](evidence/cohere-document-grounding/README.md) · Look up the refund amount in the original article. |
 | **Evaluation** · How can a correct figure produce a wrong answer? | [Apple, Apertus and FinQA](evidence/one-measure-three-results/README.md#apple) · Find the row that answers the question. |
 | **Audit** · What can I share with an independent reviewer? | [248 recorded observations](https://dossier.neomundi.io/evidence-packs/#downloads) · Download the archive, attestation and reports. |
+| **Comparison** · Does an independent evaluator agree with NeoMundi? | [Six factual checks against Datadog](evidence/neomundi-datadog-factual-detection/README.md) · Both caught the two numerical contradictions and missed the two unsupported claims; NeoMundi also flagged a correct sentence. |
 
 [See all three evaluations](evidence/one-measure-three-results/README.md) · [Review pilots and limits](CATALOG.md) · [Try 500 free observations](https://controltower.neomundi.io/welcome)
 

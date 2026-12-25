@@ -20,6 +20,7 @@ Un agent peut annoncer une réservation alors que le registre ne contient aucune
 | **Chatbot** · La réponse respecte-t-elle le document cité ? | [Huit réponses à comparer](evidence/cohere-document-grounding/README_FR.md) · Vérifiez le montant d’un remboursement dans l’article d’origine. |
 | **Évaluation** · Comment un chiffre exact se retrouve-t-il dans une réponse fausse ? | [Cas Apple, Apertus et FinQA](evidence/one-measure-three-results/README_FR.md#apple) · Retrouvez la ligne du rapport qui répond à la question. |
 | **Audit** · Quelles pièces peut-on transmettre à un tiers ? | [Dossier de 248 observations](https://dossier.neomundi.io/evidence-packs/index.fr.html#downloads) · Téléchargez l’archive, son attestation et les rapports. |
+| **Comparaison** · Un évaluateur indépendant est-il d’accord avec NeoMundi ? | [Six vérifications factuelles face à Datadog](evidence/neomundi-datadog-factual-detection/README_FR.md) · Les deux ont détecté les deux contradictions numériques et manqué les deux affirmations non étayées ; NeoMundi a aussi signalé une phrase correcte. |
 
 [Voir les trois évaluations](evidence/one-measure-three-results/README_FR.md) · [Consulter les pilotes et leurs limites](CATALOG_FR.md) · [Essayer avec 500 observations offertes](https://controltower.neomundi.io/welcome)
 
