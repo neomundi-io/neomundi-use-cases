@@ -17,6 +17,7 @@ An agent can confirm a booking that never reached the reservation system. Pick a
 | Question | What you can inspect |
 | --- | --- |
 | **n8n** · Does the reply match the booking system? | [Ten simulated reservations](evidence/n8n/README.md) · Checking the message caught four more discrepancies and added one false alert compared with checking receipts alone. |
+| **OpenGateLLM** · Does a repeated administrative question get the same answer? | [Four use cases](evidence/opengatellm/README.md) · Compare the discrepancies and see what grounding makes reviewable. |
 | **Chatbot** · Does the answer match the cited policy? | [Eight replies](evidence/cohere-document-grounding/README.md) · Look up the refund amount in the original article. |
 | **Evaluation** · How can a correct figure produce a wrong answer? | [Apple, Apertus and FinQA](evidence/one-measure-three-results/README.md#apple) · Find the row that answers the question. |
 | **Audit** · What can I share with an independent reviewer? | [248 recorded observations](https://dossier.neomundi.io/evidence-packs/#downloads) · Download the archive, attestation and reports. |
