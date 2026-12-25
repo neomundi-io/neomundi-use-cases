@@ -17,6 +17,7 @@ Un agent peut annoncer une réservation alors que le registre ne contient aucune
 | Question | Ce que vous pouvez examiner |
 | --- | --- |
 | **n8n** · Le message envoyé correspond-il au registre ? | [Dix réservations fictives](evidence/n8n/README_FR.md) · Quatre écarts supplémentaires détectés et une fausse alerte supplémentaire par rapport au contrôle des seuls reçus. |
+| **OpenGateLLM** · La même question administrative donne-t-elle la même réponse ? | [Quatre cas d’usage](evidence/opengatellm/README_FR.md) · Comparez les écarts détectés et ce que l’ancrage documentaire permet de vérifier. |
 | **Chatbot** · La réponse respecte-t-elle le document cité ? | [Huit réponses à comparer](evidence/cohere-document-grounding/README_FR.md) · Vérifiez le montant d’un remboursement dans l’article d’origine. |
 | **Évaluation** · Comment un chiffre exact se retrouve-t-il dans une réponse fausse ? | [Cas Apple, Apertus et FinQA](evidence/one-measure-three-results/README_FR.md#apple) · Retrouvez la ligne du rapport qui répond à la question. |
 | **Audit** · Quelles pièces peut-on transmettre à un tiers ? | [Dossier de 248 observations](https://dossier.neomundi.io/evidence-packs/index.fr.html#downloads) · Téléchargez l’archive, son attestation et les rapports. |
