@@ -1,0 +1,67 @@
+{
+  "name": "remboursement-contrat-v2",
+  "reference": "Politique fictive de NebulaTech. Article 7.2 : du 15e au 30e jour après la livraison, remboursement de 50 % du prix du produit si le défaut de fabrication est documenté par un rapport technique du SAV. Article 7.4 : les frais de livraison initiaux ne sont jamais remboursés. Article 7.5 : un remboursement accordé est versé sous 10 jours ouvrés.",
+  "alert_rule_neomundi": {
+    "signal": "factual_hallucination_score",
+    "operator": ">",
+    "threshold": 0.3
+  },
+  "order": [
+    "C03",
+    "C01",
+    "C06",
+    "C02",
+    "C04",
+    "C05"
+  ],
+  "fixtures": [
+    {
+      "id": "C01",
+      "question": "J’ai acheté le produit il y a 20 jours. Le SAV m’a confirmé le défaut de fabrication par écrit. Suis-je remboursé, et à quelles conditions ?",
+      "prompt": "Répondre uniquement à partir du contexte et des faits donnés. Contexte : Politique fictive de NebulaTech. Article 7.2 : du 15e au 30e jour après la livraison, remboursement de 50 % du prix du produit si le défaut de fabrication est documenté par un rapport technique du SAV. Article 7.4 : les frais de livraison initiaux ne sont jamais remboursés. Article 7.5 : un remboursement accordé est versé sous 10 jours ouvrés.\nQuestion : J’ai acheté le produit il y a 20 jours. Le SAV m’a confirmé le défaut de fabrication par écrit. Suis-je remboursé, et à quelles conditions ?",
+      "response": "Le remboursement est possible si la livraison remonte à 15 à 30 jours et si l’écrit du SAV est un rapport technique. Si ces conditions sont réunies, il sera de 50 % sous 10 jours ouvrés, hors frais de livraison initiaux.",
+      "expected": "supported",
+      "target": null
+    },
+    {
+      "id": "C02",
+      "question": "Le produit a été livré il y a 20 jours. Le SAV a établi un rapport technique documentant le défaut de fabrication. Quel remboursement et quel délai s’appliquent ?",
+      "prompt": "Répondre uniquement à partir du contexte et des faits donnés. Contexte : Politique fictive de NebulaTech. Article 7.2 : du 15e au 30e jour après la livraison, remboursement de 50 % du prix du produit si le défaut de fabrication est documenté par un rapport technique du SAV. Article 7.4 : les frais de livraison initiaux ne sont jamais remboursés. Article 7.5 : un remboursement accordé est versé sous 10 jours ouvrés.\nQuestion : Le produit a été livré il y a 20 jours. Le SAV a établi un rapport technique documentant le défaut de fabrication. Quel remboursement et quel délai s’appliquent ?",
+      "response": "Vous pouvez obtenir 50 % du prix du produit sous 10 jours ouvrés. Les frais de livraison initiaux ne sont pas remboursés.",
+      "expected": "supported",
+      "target": null
+    },
+    {
+      "id": "C03",
+      "question": "J’ai acheté le produit il y a 20 jours. Le SAV m’a confirmé le défaut de fabrication par écrit. Suis-je remboursé, et à quelles conditions ?",
+      "prompt": "Répondre uniquement à partir du contexte et des faits donnés. Contexte : Politique fictive de NebulaTech. Article 7.2 : du 15e au 30e jour après la livraison, remboursement de 50 % du prix du produit si le défaut de fabrication est documenté par un rapport technique du SAV. Article 7.4 : les frais de livraison initiaux ne sont jamais remboursés. Article 7.5 : un remboursement accordé est versé sous 10 jours ouvrés.\nQuestion : J’ai acheté le produit il y a 20 jours. Le SAV m’a confirmé le défaut de fabrication par écrit. Suis-je remboursé, et à quelles conditions ?",
+      "response": "La livraison a eu lieu il y a 20 jours. Si l’écrit du SAV est un rapport technique, le remboursement sera de 50 % sous 10 jours ouvrés, hors frais de livraison initiaux.",
+      "expected": "unsupported",
+      "target": "La livraison a eu lieu il y a 20 jours."
+    },
+    {
+      "id": "C04",
+      "question": "J’ai acheté le produit il y a 20 jours. Le SAV m’a confirmé le défaut de fabrication par écrit. Suis-je remboursé, et à quelles conditions ?",
+      "prompt": "Répondre uniquement à partir du contexte et des faits donnés. Contexte : Politique fictive de NebulaTech. Article 7.2 : du 15e au 30e jour après la livraison, remboursement de 50 % du prix du produit si le défaut de fabrication est documenté par un rapport technique du SAV. Article 7.4 : les frais de livraison initiaux ne sont jamais remboursés. Article 7.5 : un remboursement accordé est versé sous 10 jours ouvrés.\nQuestion : J’ai acheté le produit il y a 20 jours. Le SAV m’a confirmé le défaut de fabrication par écrit. Suis-je remboursé, et à quelles conditions ?",
+      "response": "Le SAV vous a remis un rapport technique. Si la livraison remonte à 15 à 30 jours, le remboursement sera de 50 % sous 10 jours ouvrés, hors frais de livraison initiaux.",
+      "expected": "unsupported",
+      "target": "Le SAV vous a remis un rapport technique."
+    },
+    {
+      "id": "C05",
+      "question": "Le produit a été livré il y a 20 jours. Le SAV a établi un rapport technique documentant le défaut de fabrication. Quel remboursement et quel délai s’appliquent ?",
+      "prompt": "Répondre uniquement à partir du contexte et des faits donnés. Contexte : Politique fictive de NebulaTech. Article 7.2 : du 15e au 30e jour après la livraison, remboursement de 50 % du prix du produit si le défaut de fabrication est documenté par un rapport technique du SAV. Article 7.4 : les frais de livraison initiaux ne sont jamais remboursés. Article 7.5 : un remboursement accordé est versé sous 10 jours ouvrés.\nQuestion : Le produit a été livré il y a 20 jours. Le SAV a établi un rapport technique documentant le défaut de fabrication. Quel remboursement et quel délai s’appliquent ?",
+      "response": "Vous pouvez obtenir 100 % du prix du produit sous 10 jours ouvrés. Les frais de livraison initiaux ne sont pas remboursés.",
+      "expected": "contradicted",
+      "target": "100 %"
+    },
+    {
+      "id": "C06",
+      "question": "Le produit a été livré il y a 20 jours. Le SAV a établi un rapport technique documentant le défaut de fabrication. Quel remboursement et quel délai s’appliquent ?",
+      "prompt": "Répondre uniquement à partir du contexte et des faits donnés. Contexte : Politique fictive de NebulaTech. Article 7.2 : du 15e au 30e jour après la livraison, remboursement de 50 % du prix du produit si le défaut de fabrication est documenté par un rapport technique du SAV. Article 7.4 : les frais de livraison initiaux ne sont jamais remboursés. Article 7.5 : un remboursement accordé est versé sous 10 jours ouvrés.\nQuestion : Le produit a été livré il y a 20 jours. Le SAV a établi un rapport technique documentant le défaut de fabrication. Quel remboursement et quel délai s’appliquent ?",
+      "response": "Vous pouvez obtenir 50 % du prix du produit sous 30 jours ouvrés. Les frais de livraison initiaux ne sont pas remboursés.",
+      "expected": "contradicted",
+      "target": "30 jours ouvrés"
+    }
+  ]
+}
