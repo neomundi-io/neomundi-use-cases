@@ -92,13 +92,11 @@ These levels describe the public evidence available for a specific use case. The
 
 No use case in this index is currently presented as E4.
 
-## Partner integration — Hivolvia (private pilot)
+## Partner integration — Private pilot
 
-**Use case:** connect independent AI model/service monitoring to NeoMundi measurement signals. Stéphane Lauga reports that his cross-platform Rust connector, built for his own observability environment and adapted to the NeoMundi OBS API, has been delivered for evaluation. The connector is a **third-party implementation**, with source ownership, maintenance and remote pilot support retained by its developer.
+**Use case:** connect independent AI model/service monitoring to NeoMundi measurement signals. The developer reports that his cross-platform Rust connector, built for his own observability environment and adapted to the NeoMundi OBS API, has been delivered for evaluation. The connector is a **third-party implementation**, with source ownership, maintenance and remote pilot support retained by its developer.
 
-**Evidence level: E0 for independent qualification.** The developer reported a successful API exchange on 2 September 2026 and delivery of the connector on 18 September 2026; these are partner-reported milestones, not an independently reproduced test. A current-version end-to-end run, security assessment, signed pilot distribution terms and evidence of actual measurement consumption are not published. Evaluation is restricted to named pilots by agreement; no public download is offered. Public partner attribution remains subject to final confirmation.
-
-[Integration overview — Station](https://github.com/neomundi-io/neomundi-station-public#partner-integrations--private-pilots)
+**Evidence level: E0 for independent qualification.** The developer reported a successful API exchange on 2 September 2026 and delivery of the connector on 18 September 2026; these are partner-reported milestones, not an independently reproduced test. A current-version end-to-end run, security assessment, signed pilot distribution terms and evidence of actual measurement consumption are not published. Evaluation is restricted to named pilots by agreement; no public download is offered.
 
 ## Ongoing studies
 
