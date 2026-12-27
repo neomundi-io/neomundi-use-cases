@@ -8,6 +8,8 @@
 
 ## Exemples publics vérifiables
 
+[REINVENT 4 · Peut-on retrouver les réglages d’une expérience avec son seul fichier JSON ?](evidence/reinvent4/README_FR.md) Avec REINVENT 4.9.34, la graine 123 apparaît dans le JSON quand elle figure dans le fichier de départ. Quand elle est fournie au lancement, le JSON indique `null`.
+
 [Ancrage documentaire Cohere](evidence/cohere-document-grounding/README_FR.md) montre comment contrôler les affirmations d’une réponse face aux documents fournis. Le dossier contient le corpus fictif, les résultats et le protocole REST.
 
 [n8n + NeoMundi : résultats, runtime et pilote](evidence/n8n/README_FR.md) rassemble le contrôle de réservations (quatre détections et une fausse alerte supplémentaires sur dix cas fictifs, décisions répétées sur deux passages), les capacités runtime et leurs limites. La campagne runtime de 1 260 tours ne démontre pas l’efficacité d’une intervention. [Le protocole réservation et son archive](evidence/n8n-neomundi-reservations/README_FR.md) restent la source de ces vingt mesures.
