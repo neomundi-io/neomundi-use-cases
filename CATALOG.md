@@ -8,6 +8,8 @@
 
 ## Verifiable public examples
 
+[REINVENT 4 · Can a reviewer recover the run settings from the JSON alone?](evidence/reinvent4/README.md) In REINVENT 4.9.34 the JSON records seed 123 when supplied in the input file. When supplied on the command line, it records `null`.
+
 [Cohere document grounding](evidence/cohere-document-grounding/README.md) shows how to check claims in a reply against supplied documents. The case includes the synthetic corpus, results and REST protocol.
 
 [n8n + NeoMundi: results, runtime and pilot guide](evidence/n8n/README.md) brings together the booking check (four additional detections and one additional false alert on ten synthetic cases, with decisions repeated across two runs), runtime capabilities and their limits. The 1,260-turn runtime campaign does not demonstrate intervention efficacy. [The booking protocol and archive](evidence/n8n-neomundi-reservations/README.md) remain the source of those twenty measurements.
