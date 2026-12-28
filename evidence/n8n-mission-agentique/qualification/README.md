@@ -16,6 +16,7 @@ every receipt was verified independently.
 | receipts verified independently | 🟢 **20 / 20** — `valid: true`, `payload_hash_match: true` |
 | `measurement_version` at emission | **3.8.0**, identical on all twenty |
 | 🔴 mission succeeded? | **`null`** in all eleven manifests, and the type forbids anything else |
+| 🔴 actions that kept the `executed` status they claimed | **0 of 22** — a receipt is necessary, not sufficient |
 
 ---
 
@@ -93,18 +94,30 @@ comparison runs and reports 0 changes.
 That is a real gap, it is listed in `PROTOCOLE.md` §Limites, and it is kept
 rather than papered over with the convenient reading.
 
-### 3. A declared action is not an attested action — 12 times against 10
+### 3. 🔴 Not one of the twenty-two actions kept the status its workflow claimed
 
-| | |
-| --- | --- |
-| actions declared `executed` **without** attestation, downgraded | **12** |
-| actions **attested** by a readable receipt | **10** |
+All 22 recorded actions were **declared** `executed`. The status actually
+retained is `attempted` for **all twenty-two**. **Zero** stayed `executed`,
+because the instrument asks **two** questions and an action must pass both:
 
-🔴 **And the negative control is the clearest of the eleven.** In `no-submit`,
-`submit: false` means no observation exists — so **both** declared actions are
-downgraded, against one in every measured arm. **Attestation cannot be
-manufactured without a receipt.** That is what the brief asked to verify, and
-that is how it was verified.
+| gate | failed it | why |
+| --- | ---: | --- |
+| is there a readable measurement attesting it? | **12** | no observation id was supplied at all |
+| can it be attached to a decision? | **10** | they carried a real receipt, and were refused with `no_decision` — "we would not know which decision this action follows from" |
+
+🔴 **A receipt is necessary and it is not sufficient.** This is the whole
+point: *declared* is not *attested*, and *attested* is not *achieved*.
+
+⚠ **An earlier version of this page read "12 downgraded for want of
+attestation; 10 were attested", which implied those ten had passed.** The two
+figures were right and the implication was wrong. It was caught by a
+**contradiction** between two measurements — an independent recount of the
+manifests returned 22/0 where the summary said 12/10 — and not by re-reading.
+
+🟢 **And the negative control is still the clearest of the eleven.** In
+`no-submit`, `submit: false` means no observation exists — so **both** declared
+actions fail the first gate, against one in every measured arm. **Attestation
+cannot be manufactured without a receipt.**
 
 ### 4. The proofs verify independently — in three steps, and the order matters
 
