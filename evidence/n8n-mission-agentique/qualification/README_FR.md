@@ -126,6 +126,29 @@ instants plus tard. La passe cadencée (1 500 ms entre appels) a rendu **20/20**
 déjà prise. C'est l'achèvement d'une étape limitée en débit, **pas** un rejeu
 sélectif des tests.
 
+### 6. 🟢 Et la troisième étape ne demande aucune clé — mesuré, pas supposé
+
+Les vingt reçus ont été recontrôlés sur `GET /v1/rgc/verify/{request_id}`
+**sans aucun en-tête d'autorisation** :
+
+| | |
+| --- | --- |
+| HTTP 200 | **20 / 20** |
+| `valid` · `payload_hash_match` · `signature_valid` | **20 / 20** chacun |
+| `reprojection_status: match` | **20 / 20** |
+
+⚠ **Ce que cela veut dire, et ne veut pas dire.** Relire l'**observation**
+demande toujours une clé — `GET /v1/govern/{request_id}` rend `422` sans elle.
+Contrôler le **contrat**, non. Mais le contrat doit avoir été **émis**, et
+l'émettre demande une clé : la route sans clé ne répond donc que pour des reçus
+que quelqu'un a déjà scellés. Personne ne fait apparaître une preuve pour une
+mesure que nul n'a scellée.
+
+🔴 **Et la sonde sait dire non**, seule raison pour laquelle vingt `200`
+identiques signifient quelque chose : un `request_id` bien formé mais inconnu
+rend **404** sur cette même route, et un mauvais hôte ne rend rien. Relevé :
+[`runs-QUALIF-20261228/verification-sans-cle.json`](runs-QUALIF-20261228/verification-sans-cle.json).
+
 ---
 
 ## 🔴 Deux défauts que cette qualification a trouvés dans le connecteur

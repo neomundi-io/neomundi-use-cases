@@ -128,6 +128,28 @@ The observations were on record — re-read `200` moments later. The paced pass
 observation**: emitting a contract acts on an observation already taken. This
 is the completion of a rate-limited step, **not** a selective replay of tests.
 
+### 6. 🟢 And the third step needs no key at all — measured, not assumed
+
+All twenty receipts were re-checked on `GET /v1/rgc/verify/{request_id}` with
+**no authorisation header**:
+
+| | |
+| --- | --- |
+| HTTP 200 | **20 / 20** |
+| `valid` · `payload_hash_match` · `signature_valid` | **20 / 20** each |
+| `reprojection_status: match` | **20 / 20** |
+
+⚠ **What it does and does not mean.** Reading the **observation** still needs a
+key — `GET /v1/govern/{request_id}` answers `422` without one. Checking the
+**contract** does not. But the contract must be **emitted** first, and emitting
+it needs a key, so the keyless route answers only for receipts someone has
+already sealed. Nobody conjures a proof for a measurement no one sealed.
+
+🔴 **And the probe can say no**, which is the only reason twenty identical
+`200`s mean anything: a well-formed but unknown `request_id` returns **404** on
+that same route, and a wrong host returns nothing at all. Record:
+[`runs-QUALIF-20261228/verification-sans-cle.json`](runs-QUALIF-20261228/verification-sans-cle.json).
+
 ---
 
 ## 🔴 Two defects this qualification found in the connector
