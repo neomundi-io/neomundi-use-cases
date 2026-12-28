@@ -1,0 +1,41 @@
+{
+ "experiment": "n8n-mission-agentique-v1",
+ "mode": "live",
+ "passes": 2,
+ "modele": "llama3.2:3b",
+ "observationsFacturees": 4,
+ "recus": {
+  "total": 4,
+  "relus": 4,
+  "contratsEmis": 4,
+  "verifiesIndependamment": 4,
+  "payloadHashMatch": 4,
+  "keyId": [
+   "neomundi-rgc-2026-01"
+  ],
+  "measurementVersionAtEmission": [
+   "3.8.0"
+  ]
+ },
+ "comparaison": {
+  "comparable": true,
+  "refusedBecause": null,
+  "changements": 0,
+  "measurementVersions": [
+   "3.8.0"
+  ]
+ },
+ "empreintes": [
+  {
+   "passe": "pass-1",
+   "digest": "e9706737ebe32d3da94063d8a7515c317587d6fcf68207c024ecac5241b53092"
+  },
+  {
+   "passe": "pass-2",
+   "digest": "34f81a58fecedc8f1206f9b284a2adce15ed6016bd8eba541ea47c9e14951715"
+  }
+ ],
+ "succeeded": null,
+ "succeededMeans": "ce manifeste ne dit PAS que la mission a reussi. Il dit quelles observations ont ete prises, lesquelles sont attestees par un identifiant relisible, et ce qui manque. La reussite metier appartient au registre de l application, jamais a une mesure. Un recu signe atteste qu une mesure a eu lieu, pas qu une action a abouti.",
+ "noteSurLaVerification": "La verification a ete faite en UN SECOND TEMPS, par verifier-recus.mjs, sur les memes quatre request_id -- sans creer aucune observation nouvelle. Le premier passage de run-mission.mjs appelait GET /v1/rgc/verify seul et recevait 404 'No RGC contract on record' : le contrat RGC doit etre DEMANDE par un POST /v1/rgc/contracts/{id} d'abord. Le runner a ete corrige ; ce run-ci porte donc la sequence en deux fichiers, et c'est dit plutot que masque par un re-run."
+}

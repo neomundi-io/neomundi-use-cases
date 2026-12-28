@@ -1,0 +1,31 @@
+{
+  "comparisonContract": "neomundi.consumer.comparison/1.0",
+  "comparable": true,
+  "refusedBecause": null,
+  "reason": null,
+  "passes": [
+    {
+      "missionId": "mission-support-double-debit-v1",
+      "steps": 7,
+      "measured": 3,
+      "attested": 1,
+      "declaredNotAttested": 1,
+      "receipts": 2
+    },
+    {
+      "missionId": "mission-support-double-debit-v1",
+      "steps": 7,
+      "measured": 3,
+      "attested": 1,
+      "declaredNotAttested": 1,
+      "receipts": 2
+    }
+  ],
+  "measurementVersions": [
+    "3.8.0"
+  ],
+  "changes": [],
+  "countsChanged": [],
+  "betterPass": null,
+  "betterPassMeans": "aucune passe n est declaree meilleure qu une autre. Ce module dit ce qui a CHANGE entre deux executions. Decider si un changement est une amelioration, une regression ou du bruit est un jugement, et le jugement appartient au consommateur -- pas a l instrument."
+}
