@@ -124,6 +124,15 @@ pause, ils heurtent la limite de débit : la première passe a rendu 11/20. Une
 pause de 1 500 ms suffit. **La re-vérification ne crée aucune observation** —
 émettre un contrat porte sur une observation déjà prise.
 
+🟢 **Et sans clé.** Mesuré le 2026-12-28 sur les vingt : `GET
+/v1/rgc/verify/{request_id}` rend `200`, `valid`, `payload_hash_match` et
+`signature_valid` **sans aucun en-tête d'autorisation** — 20/20. ⚠ Mais le
+contrat doit avoir été **émis** avant, et l'émettre demande une clé. 🔴 Le
+contrôle sait dire non : un identifiant inconnu rend `404`, `GET /v1/govern`
+sans clé rend `422`, un mauvais hôte ne rend rien — sans quoi vingt `200`
+identiques mesureraient l'outil. Relevé :
+`runs-QUALIF-20261228/verification-sans-cle.json`.
+
 🟢 **Un tiers peut tout revérifier sans rien exécuter** : les `request_id` sont
 dans `runs-QUALIF-20261228/*/manifest.json`, et les trois appels ci-dessus
 suffisent. Aucune observation nouvelle n'est facturée par une vérification.
