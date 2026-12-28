@@ -71,8 +71,7 @@ respecter.
 
 🔴 **Les nœuds 10 et 11 sont le cœur de la question 5.** Le nœud 10 déclare une
 action exécutée sans fournir d'identifiant d'observation : le connecteur doit
-la **dégrader** en `attempted`. Le nœud 11 en fournit un : elle reste
-`executed`, attestée.
+la **dégrader** en `attempted`. Le nœud 11 référence la seconde mesure si elle existe. Dans les dix passes mesurées, cette action est attestée et conserve le statut `attempted` faute de décision liée (`no_decision`). Dans le témoin sans soumission, les deux actions restent sans attestation.
 
 ---
 
@@ -136,8 +135,7 @@ identiques mesureraient l'outil. Relevé :
 `runs-QUALIF-20261228/verification-sans-cle.json`.
 
 🟢 **Un tiers peut tout revérifier sans rien exécuter** : les `request_id` sont
-dans `runs-QUALIF-20261228/*/manifest.json`, et les trois appels ci-dessus
-suffisent. Aucune observation nouvelle n'est facturée par une vérification.
+dans `runs-QUALIF-20261228/*/manifest.json`, et seul le GET public de vérification est nécessaire pour ces contrats déjà émis. Aucune observation nouvelle n'est facturée par une vérification.
 
 ---
 
