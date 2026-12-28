@@ -1,0 +1,24 @@
+[
+  {
+    "requestId": "5b736ede-ad63-4779-8317-7c9e135e422b",
+    "verifie": false,
+    "statut": 404,
+    "corps": {
+      "error": "not_found",
+      "detail": "No RGC contract on record for this request_id.",
+      "request_id": "2dd6b89d-0c08-4ace-8175-b525c7548efc",
+      "timestamp": "2026-12-28T15:35:46.121572"
+    }
+  },
+  {
+    "requestId": "065e72cc-04be-48db-960a-169d13f1f4a6",
+    "verifie": false,
+    "statut": 404,
+    "corps": {
+      "error": "not_found",
+      "detail": "No RGC contract on record for this request_id.",
+      "request_id": "bc4740d6-1499-441a-b8e3-d333611a1c70",
+      "timestamp": "2026-12-28T15:35:46.168169"
+    }
+  }
+]

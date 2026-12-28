@@ -1,0 +1,50 @@
+[
+  {
+    "passe": "pass-1",
+    "requestId": "5b736ede-ad63-4779-8317-7c9e135e422b",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "measurementVersionAtEmission": "3.8.0",
+    "canonicalization": "sorted-json-utf8",
+    "hashAlgorithm": "sha256"
+  },
+  {
+    "passe": "pass-1",
+    "requestId": "065e72cc-04be-48db-960a-169d13f1f4a6",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "measurementVersionAtEmission": "3.8.0",
+    "canonicalization": "sorted-json-utf8",
+    "hashAlgorithm": "sha256"
+  },
+  {
+    "passe": "pass-2",
+    "requestId": "cd7fb1e9-e879-45b1-b000-97a3e2fcc411",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "measurementVersionAtEmission": "3.8.0",
+    "canonicalization": "sorted-json-utf8",
+    "hashAlgorithm": "sha256"
+  },
+  {
+    "passe": "pass-2",
+    "requestId": "e7a95daf-4f33-4971-95f5-895f972b4f82",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "measurementVersionAtEmission": "3.8.0",
+    "canonicalization": "sorted-json-utf8",
+    "hashAlgorithm": "sha256"
+  }
+]

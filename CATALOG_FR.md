@@ -14,6 +14,8 @@
 
 [n8n + NeoMundi : résultats, runtime et pilote](evidence/n8n/README_FR.md) rassemble le contrôle de réservations (quatre détections et une fausse alerte supplémentaires sur dix cas fictifs, décisions répétées sur deux passages), les capacités runtime et leurs limites. La campagne runtime de 1 260 tours ne démontre pas l’efficacité d’une intervention. [Le protocole réservation et son archive](evidence/n8n-neomundi-reservations/README_FR.md) restent la source de ces vingt mesures.
 
+[Une mission agentique mesurée](evidence/n8n-mission-agentique/README_FR.md) exécute **deux fois** la même mission de support — un agent, trois outils, sept étapes — et vérifie ses quatre reçus indépendamment (`valid: true`, `payload_hash_match: true`, `measurement_version 3.8.0`). 🔴 2 étapes sur 7 portent une observation, une action déclarée exécutée **sans attestation** est dégradée et conservée, et `succeeded` vaut `null` : un reçu signé atteste une mesure, jamais un résultat métier.
+
 [Une mesure, trois résultats](evidence/one-measure-three-results/README_FR.md) présente trois cas Station du **16 décembre 2026**. Apple sur Apertus et Dollar General sur Mistral renvoient à leur rapport financier et à leur mesure signée. Le dossier MED sur PubMedQA est téléchargeable avec son vérificateur hors ligne.
 
 ## Index des pilotes
