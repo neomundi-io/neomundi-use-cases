@@ -70,29 +70,42 @@ Within each arm, the manifests are identical on every compared field —
 measured, attested, action status, decision outcome. 🟢 **"Nothing changed" is
 a result**, not an absence of one.
 
-### 2. 🔴 The comparator REFUSED the cross-comparison, and that refusal is the finding
+### 2. 🟢 The controlled variation IS measured — and then dropped before the comparison
 
-Comparing `nominal` against `temperature` — the controlled variation — returns:
+This is the finding the first version of this page got wrong. The variation is
+not unmeasurable. It is measured, in the token counts, and plainly:
+
+| arm | temperature | tokens read (classify / draft) |
+| --- | ---: | --- |
+| `nominal` ×4 | 0 | **151 / 117** — identical on all four |
+| `tool-failure` ×3 | 0 | **151 / 117** — identical on all three |
+| `temperature` ×3 | 1.0 | **152 / 120** · **151 / 189** · **153 / 151** — every pass different |
+
+🟢 **Seven executions at temperature 0 produced byte-identical counts; three
+at 1.0 produced three different ones.** The instrument captured the behavioural
+variation. The node read those counts automatically, with no declaration.
+
+🔴 **And then the mission manifest throws the number away.** `tokenCount`
+appears in **no** step of **any** manifest — the field simply is not carried. So
+the comparator, which reads manifests, is structurally unable to see the one
+quantity that varied. On top of that, the cross-arm comparison was **refused**
+outright for a different reason:
 
 ```
 comparable: false   refusedBecause: mission_ids_differ   changes: 0
 ```
 
-⚠ **Read the two lines in the right order.** The comparator declines to call
-two *different missions* comparable; it is built to compare **passes of one
-mission**, and it says so rather than producing a verdict it cannot support.
-The `0` beside it is therefore **not** a measured "no drift" — it is the
-count of changes found in a comparison that was refused.
+⚠ The `0` beside that refusal is **not** a measured absence of drift — it is the
+change count of a comparison that did not happen.
 
-🔴 **So the controlled variation is NOT shown to be measurable by this
-comparator, and it is not shown to be unmeasurable either.** Raising the
-temperature to 1.0 visibly changed the model's words; whether that is
-detectable here is **unanswered**, because the only tool that could answer
-declined. Within each arm — where the mission id is the same — the
-comparison runs and reports 0 changes.
+🔴 **So the gap is precise, and much narrower than "cannot detect drift":
+the count is measured, then dropped before comparison.** Closing it is a
+one-field addition to the manifest, not a new instrument. It is limit n° 3 in
+`PROTOCOLE.md`.
 
-That is a real gap, it is listed in `PROTOCOLE.md` §Limites, and it is kept
-rather than papered over with the convenient reading.
+Within each arm — where the mission id is the same — the comparison does run,
+and reports 0 changes on everything it does compare: steps, receipts,
+attestation state, outcome.
 
 ### 3. 🔴 Not one of the twenty-two actions kept the status its workflow claimed
 

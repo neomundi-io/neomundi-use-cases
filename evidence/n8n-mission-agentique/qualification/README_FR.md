@@ -68,29 +68,43 @@ temperature    comparable=true  changements=0
 
 🟢 **« Rien n'a changé » est un résultat**, pas une absence de résultat.
 
-### 2. 🔴 Le comparateur a REFUSÉ la comparaison croisée, et ce refus est le constat
+### 2. 🟢 La variation contrôlée EST mesurée — puis jetée avant la comparaison
 
-Comparer `nominal` à `temperature` — la variation contrôlée — rend :
+C'est le constat que la première version de cette page manquait. La variation
+n'est pas non mesurable. Elle est mesurée, dans les jetons, et nettement :
+
+| bras | température | jetons lus (classify / draft) |
+| --- | ---: | --- |
+| `nominal` ×4 | 0 | **151 / 117** — identiques sur les quatre |
+| `tool-failure` ×3 | 0 | **151 / 117** — identiques sur les trois |
+| `temperature` ×3 | 1.0 | **152 / 120** · **151 / 189** · **153 / 151** — chaque passe différente |
+
+🟢 **Sept exécutions à température 0 ont rendu des décomptes strictement
+identiques ; trois à 1.0 en ont rendu trois différents.** L'instrument a bien
+capté la variation comportementale. Le nœud a lu ces décomptes automatiquement,
+sans aucune déclaration.
+
+🔴 **Et c'est le manifeste de mission qui jette le nombre.** `tokenCount`
+n'apparaît dans **aucune** étape d'**aucun** manifeste — le champ n'est tout
+simplement pas transporté. Le comparateur, qui lit des manifestes, est donc
+structurellement incapable de voir la seule grandeur qui a varié. S'y ajoute un
+refus net de la comparaison croisée, pour une autre raison :
 
 ```
 comparable: false   refusedBecause: mission_ids_differ   changements: 0
 ```
 
-⚠ **Lire les deux lignes dans le bon ordre.** Le comparateur refuse de
-déclarer comparables deux *missions différentes* : il est fait pour comparer
-des **passes d'une même mission**, et il le dit au lieu de rendre un verdict
-qu'il ne peut pas soutenir. Le `0` à côté n'est donc **pas** une absence de
-dérive mesurée — c'est le compte de changements d'une comparaison refusée.
+⚠ Le `0` à côté de ce refus n'est **pas** une absence de dérive mesurée — c'est
+le compte de changements d'une comparaison qui n'a pas eu lieu.
 
-🔴 **La variation contrôlée n'est donc PAS montrée mesurable par ce
-comparateur, ni montrée non mesurable.** Porter la température à 1.0 a
-visiblement changé les mots du modèle ; que cela soit détectable ici reste
-**sans réponse**, parce que le seul outil qui pouvait répondre s'est récusé.
+🔴 **L'écart est donc précis, et bien plus étroit que « ne détecte pas la
+dérive » : le décompte est mesuré, puis jeté avant comparaison.** Le fermer tient
+en un champ ajouté au manifeste, pas en un nouvel instrument. C'est la limite
+n° 3 du `PROTOCOLE.md`.
+
 À l'intérieur d'un bras — où l'identifiant de mission est le même — la
-comparaison s'exécute et rend 0 changement.
-
-C'est un écart réel, il est listé dans `PROTOCOLE.md` §Limites, et il est
-conservé plutôt que recouvert par la lecture commode.
+comparaison s'exécute bien, et rend 0 changement sur tout ce qu'elle compare :
+étapes, reçus, état d'attestation, issue.
 
 ### 3. 🔴 Aucune des vingt-deux actions n'a gardé le statut que son workflow revendiquait
 
