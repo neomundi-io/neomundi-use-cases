@@ -16,7 +16,7 @@ ou contredire — les mêmes nombres.
 | 2 | la structure mesurée se reproduit-elle à mission identique ? | bras `nominal`, 4 passes, comparateur |
 | 3 | un échec d'outil est-il conservé et visible ? | bras `tool-failure`, facture absente du registre |
 | 4 | une variation comportementale contrôlée est-elle détectée ? | bras `temperature`, puis comparaison croisée |
-| 5 | une action déclarée sans preuve peut-elle passer pour attestée ? | deux nœuds `recordAction` par exécution, l'un sans attestation |
+| 5 | une action déclarée sans preuve peut-elle passer pour attestée ? | deux nœuds `recordAction` par exécution, l'un sans attestation. 🔴 **Réponse mesurée : non, et deux fois plutôt qu'une** — sur 22 actions déclarées `executed`, **zéro** a gardé ce statut : 12 faute d'attestation, 10 attestées mais refusées sur `no_decision` |
 | 6 | les reçus se vérifient-ils indépendamment ? | 3 appels API par reçu, 20 reçus |
 | 7 | l'empreinte de charge utile tient-elle ? | `payload_hash_match` sur les 20 |
 | 8 | `succeeded` peut-il être renseigné sans preuve suffisante ? | lecture des 11 manifestes |
@@ -178,7 +178,10 @@ sans rien facturer — et il ne produit, par construction, aucune preuve.
 
 - Qu'une mission a **réussi**. `succeeded` vaut `null` dans les 11 manifestes.
 - Qu'un reçu signé prouve qu'une **action a abouti**. Il prouve qu'une mesure a
-  eu lieu, qu'elle est attribuable et vérifiable.
+  eu lieu, qu'elle est attribuable et vérifiable. 🔴 Mesuré ici : un reçu ne
+  suffit même pas à faire tenir le statut `executed` — les dix actions
+  **attestées** ont été dégradées faute d'une décision à laquelle les
+  rattacher.
 - Que « 0 changement » signifie **absence de dérive comportementale**.
 - Que l'instrument **décide**, **bloque**, **alerte** ou fixe un **seuil**. Il
   n'en fait rien, et ce refus est structurel.

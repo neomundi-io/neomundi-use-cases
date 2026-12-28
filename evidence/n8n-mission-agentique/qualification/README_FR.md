@@ -16,6 +16,7 @@ réelle ; chaque reçu a été vérifié indépendamment.
 | reçus vérifiés indépendamment | 🟢 **20 / 20** — `valid: true`, `payload_hash_match: true` |
 | `measurement_version` à l'émission | **3.8.0**, identique sur les vingt |
 | 🔴 mission réussie ? | **`null`** dans les onze manifestes, et le type l'y oblige |
+| 🔴 actions ayant gardé le statut « exécutée » revendiqué | **0 sur 22** — un reçu est nécessaire, pas suffisant |
 
 ---
 
@@ -91,17 +92,31 @@ comparaison s'exécute et rend 0 changement.
 C'est un écart réel, il est listé dans `PROTOCOLE.md` §Limites, et il est
 conservé plutôt que recouvert par la lecture commode.
 
-### 3. Une action déclarée n'est pas une action attestée — 12 contre 10
+### 3. 🔴 Aucune des vingt-deux actions n'a gardé le statut que son workflow revendiquait
 
-| | |
-| --- | --- |
-| actions déclarées `executed` **sans** attestation, dégradées | **12** |
-| actions **attestées** par un reçu relisible | **10** |
+Les 22 actions enregistrées ont toutes été **déclarées** `executed`. Le statut
+réellement retenu est `attempted` pour les **vingt-deux**. **Zéro** est restée
+`executed`, parce que l'instrument pose **deux** questions et qu'une action doit
+passer les deux :
 
-🔴 **Et le témoin négatif est le plus clair des onze.** Dans `no-submit`,
-`submit: false` fait qu'aucune observation n'existe — les **deux** actions
-déclarées y sont donc dégradées, contre une dans chaque bras mesuré.
-**L'attestation ne se fabrique pas sans reçu.**
+| verrou | n'y passent pas | motif |
+| --- | ---: | --- |
+| existe-t-il une mesure relisible qui l'atteste ? | **12** | aucun identifiant d'observation n'a été fourni |
+| peut-on la rattacher à une décision ? | **10** | elles portaient un vrai reçu, et ont été refusées sur `no_decision` — « on ne saurait pas de quelle décision cette action découle » |
+
+🔴 **Un reçu est nécessaire et il ne suffit pas.** C'est tout l'enjeu :
+*déclarée* n'est pas *attestée*, et *attestée* n'est pas *aboutie*.
+
+⚠ **Une version antérieure de cette page disait « 12 dégradées faute
+d'attestation ; 10 étaient attestées », ce qui laissait croire que ces dix
+avaient passé.** Les deux nombres étaient justes, l'implication était fausse.
+Trouvé par **contradiction** entre deux mesures — un recomptage indépendant des
+manifestes rendait 22/0 là où le résumé disait 12/10 — et non par relecture.
+
+🟢 **Et le témoin négatif reste le plus clair des onze.** Dans
+`no-submit`, `submit: false` fait qu'aucune observation n'existe — les **deux**
+actions déclarées échouent donc au premier verrou, contre une dans chaque bras
+mesuré. **L'attestation ne se fabrique pas sans reçu.**
 
 ### 4. Les preuves se vérifient indépendamment — en trois temps, et l'ordre compte
 
