@@ -1,0 +1,189 @@
+# Qualification on a real n8n instance — 11 executions, 20 receipts, 20 verified
+
+[Français](README_FR.md) · [Protocol](PROTOCOLE.md) · [The earlier demonstration](../README.md) · [Connector](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/n8n)
+
+On 28 December 2026 the same agentic mission was run **eleven times inside a
+real n8n engine**, across four arms, with the **published** community node
+installed from npm. Every model call produced a real NeoMundi observation;
+every receipt was verified independently.
+
+| | |
+| --- | --- |
+| n8n | **2.50.20**, executed via its own CLI (`mode: cli`) |
+| connector | `n8n-nodes-neomundi` **0.1.1**, installed from **npm** |
+| executions | **11 planned, 11 succeeded, 0 failed** |
+| observations billed | **20** |
+| receipts verified independently | 🟢 **20 / 20** — `valid: true`, `payload_hash_match: true` |
+| `measurement_version` at emission | **3.8.0**, identical on all twenty |
+| 🔴 mission succeeded? | **`null`** in all eleven manifests, and the type forbids anything else |
+
+---
+
+## 🔴 Read this first: what is NOT established
+
+**No mission is declared successful.** `succeeded` is `null` in **11 manifests
+out of 11**. A signed receipt attests that a *measurement* took place, is
+attributable and can be verified by a third party. Whether the refund was
+really issued is the **ledger's** answer.
+
+**The n8n instance is local and isolated, not OVH.** No n8n instance exists in
+the organisation's environment registry, and creating an OVH instance requires
+a human-validated elevation — the project's API key is **`GET`-only**. Running
+n8n on the existing shared CI runner would have perturbed it, which the brief
+forbade. So this ran on an isolated local instance. **What that does and does
+not prove is in `PROTOCOLE.md` §Limites.**
+
+**The mission layer is not published.** `mission.js` and `compare.js` are
+**not** in `n8n-nodes-neomundi@0.1.1` — they were merged after it. The n8n node
+exercised here *is* the published artefact; the manifest and the comparator
+come from the canonical repository's build. 🔴 **A third party cannot reproduce
+the manifest layer from npm today.**
+
+---
+
+## The four arms, and why four
+
+| arm | n | what varies | what it is for |
+| --- | ---: | --- | --- |
+| `nominal` | 4 | nothing | **repetition of identical missions** — does the measured structure reproduce? |
+| `tool-failure` | 3 | the refund targets `inv_404`, absent from the ledger | **a tool that fails**, and whose failure is kept |
+| `temperature` | 3 | `temperature: 1.0` instead of `0` | **controlled behavioural variation** |
+| `no-submit` | 1 | `submit: false` | **negative control**: no receipt, therefore no attestation possible |
+
+🔴 **One parameter changes per arm, and only one.** Comparing two things at
+once measures neither.
+
+---
+
+## What the eleven executions established
+
+### 1. The measured structure reproduces, exactly
+
+```
+nominal        comparable=true  changes=0
+tool-failure   comparable=true  changes=0
+temperature    comparable=true  changes=0
+```
+
+Within each arm, the manifests are identical on every compared field —
+measured, attested, action status, decision outcome. 🟢 **"Nothing changed" is
+a result**, not an absence of one.
+
+### 2. 🔴 The comparator REFUSED the cross-comparison, and that refusal is the finding
+
+Comparing `nominal` against `temperature` — the controlled variation — returns:
+
+```
+comparable: false   refusedBecause: mission_ids_differ   changes: 0
+```
+
+⚠ **Read the two lines in the right order.** The comparator declines to call
+two *different missions* comparable; it is built to compare **passes of one
+mission**, and it says so rather than producing a verdict it cannot support.
+The `0` beside it is therefore **not** a measured "no drift" — it is the
+count of changes found in a comparison that was refused.
+
+🔴 **So the controlled variation is NOT shown to be measurable by this
+comparator, and it is not shown to be unmeasurable either.** Raising the
+temperature to 1.0 visibly changed the model's words; whether that is
+detectable here is **unanswered**, because the only tool that could answer
+declined. Within each arm — where the mission id is the same — the
+comparison runs and reports 0 changes.
+
+That is a real gap, it is listed in `PROTOCOLE.md` §Limites, and it is kept
+rather than papered over with the convenient reading.
+
+### 3. A declared action is not an attested action — 12 times against 10
+
+| | |
+| --- | --- |
+| actions declared `executed` **without** attestation, downgraded | **12** |
+| actions **attested** by a readable receipt | **10** |
+
+🔴 **And the negative control is the clearest of the eleven.** In `no-submit`,
+`submit: false` means no observation exists — so **both** declared actions are
+downgraded, against one in every measured arm. **Attestation cannot be
+manufactured without a receipt.** That is what the brief asked to verify, and
+that is how it was verified.
+
+### 4. The proofs verify independently — in three steps, and the order matters
+
+```
+GET  /v1/govern/{request_id}          -> 200, the observation is on record
+POST /v1/rgc/contracts/{request_id}   -> 200, the signed contract is emitted
+GET  /v1/rgc/verify/{request_id}      -> valid: true, payload_hash_match: true
+```
+
+`canonicalization: sorted-json-utf8`, `hash_algorithm: sha256`,
+`key_id: neomundi-rgc-2026-01` — on all twenty.
+
+### 5. 🔴 The first verification pass returned 11/20, and it is kept
+
+Three calls per receipt, chained with no pause, hit the API's **rate limit**.
+The observations were on record — re-read `200` moments later. The paced pass
+(1 500 ms between calls) returned **20/20**.
+
+**Both files are published**: `receipts-verified.json` (11/20) and
+`receipts-verified-cadence.json` (20/20). ⚠ Re-verifying created **no new
+observation**: emitting a contract acts on an observation already taken. This
+is the completion of a rate-limited step, **not** a selective replay of tests.
+
+---
+
+## 🔴 Two defects this qualification found in the connector
+
+### The automatic token detection does not read Ollama's native API
+
+Against `POST /api/generate`, every measurement returned
+`not_submitted_no_token_count`: Ollama answers with `prompt_eval_count` and
+`eval_count`, not with `usage.{prompt_tokens, completion_tokens,
+total_tokens}`. **The node refused rather than invented** — which is correct —
+but an n8n author wiring Ollama's native endpoint gets nothing measured and no
+obvious reason why.
+
+🟢 Against Ollama's **OpenAI-compatible** endpoint `POST /v1/chat/completions`,
+the automatic detection works: **151** and **117** tokens read without any
+declaration. The workflows published here use that endpoint, and
+`PROTOCOLE.md` says why.
+
+### An n8n workflow with no `id` is duplicated on every import
+
+`n8n import:workflow` **creates** a workflow rather than updating when the JSON
+carries no `id`. Measured here: two rows with the same name, and an execution
+that ran the **stale** one — the verdict with it. The builder now emits a stable
+`id` per arm.
+
+---
+
+## Cost, stated plainly
+
+| | |
+| --- | --- |
+| observations billed | **20** (2 per measured execution × 10) |
+| re-verification | **0** new observations |
+| API calls | 22 measurements+reads for the run, then 60 for the first verification pass and 60 for the paced one |
+
+Every submitted observation is a billed measurement, and **there is no mission
+tariff**. The `no-submit` arm produces a complete manifest with **zero** billed
+observation.
+
+---
+
+## Files
+
+| | |
+| --- | --- |
+| `build-workflow.mjs` | builds the importable n8n workflow for one arm |
+| `workflow-*.json` | the four importable workflows, as executed |
+| `run-qualification.mjs` | the harness: build, import, execute, manifest, compare, verify |
+| `reverifier-cadence.mjs` | re-verifies an existing run's receipts, with pacing, creating no observation |
+| `runs-QUALIF-20261228/summary.json` | the arithmetic of the whole qualification |
+| `runs-QUALIF-20261228/<arm>-<n>/n8n-execution.json` | the **raw** n8n output, kept for every execution |
+| `runs-QUALIF-20261228/<arm>-<n>/manifest.json` | the mission manifest and its SHA-256 digest |
+| `runs-QUALIF-20261228/comparisons.json` | per-arm comparison |
+| `runs-QUALIF-20261228/comparison-croisee.json` | `nominal` against `temperature` |
+| `runs-QUALIF-20261228/receipts-verified*.json` | both verification passes |
+
+Measurements were taken with the **service verification account**, its guard
+passed first (verdict `AUTORISÉ`, offline), and every record carries
+`excluded_from: public_cohorts_and_pilots`.

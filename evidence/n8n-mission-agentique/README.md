@@ -1,6 +1,6 @@
 # A measured agentic mission: one agent, three tools, two passes
 
-[Français](README_FR.md) · [Reproduce](REPRODUIRE.md) · [Booking use case](../n8n-neomundi-reservations/README.md) · [Connector](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/n8n)
+[Français](README_FR.md) · [Reproduce](REPRODUIRE.md) · 🟢 [**Qualification on a real n8n: 11 executions, 20 receipts verified**](qualification/README.md) · [Booking use case](../n8n-neomundi-reservations/README.md) · [Connector](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/n8n)
 
 On 28 December 2026, the same support mission was run **twice**: a classifying
 model call, three tool calls against a frozen ledger, a drafting model call,

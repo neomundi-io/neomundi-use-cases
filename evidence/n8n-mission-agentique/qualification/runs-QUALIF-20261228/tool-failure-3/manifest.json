@@ -1,0 +1,155 @@
+{
+  "manifest": {
+    "missionContract": "neomundi.consumer.mission/1.0",
+    "missionId": "mission-qualif-tool-failure",
+    "agent": "support-agent",
+    "session": "qualif-tool-failure",
+    "startedAt": "2026-12-28T17:53:30.589Z",
+    "endedAt": "2026-12-28T17:53:58.825Z",
+    "steps": [
+      {
+        "index": 0,
+        "kind": "model_call",
+        "name": "classify_intent",
+        "at": null,
+        "requestId": "b886f9d4-82cc-409f-a388-7efe1a827d52",
+        "measured": true,
+        "attested": false,
+        "actionStatus": null,
+        "actionClaimedStatus": null,
+        "actionDowngradedBecause": null,
+        "decisionOutcome": null,
+        "agent": "support-agent",
+        "session": "qualif-tool-failure",
+        "detail": "submitted"
+      },
+      {
+        "index": 1,
+        "kind": "tool_call",
+        "name": "lookup_customer",
+        "at": null,
+        "requestId": null,
+        "measured": false,
+        "attested": false,
+        "actionStatus": null,
+        "actionClaimedStatus": null,
+        "actionDowngradedBecause": null,
+        "decisionOutcome": null,
+        "agent": "support-agent",
+        "session": "qualif-tool-failure",
+        "detail": "ok"
+      },
+      {
+        "index": 2,
+        "kind": "tool_call",
+        "name": "list_invoices",
+        "at": null,
+        "requestId": null,
+        "measured": false,
+        "attested": false,
+        "actionStatus": null,
+        "actionClaimedStatus": null,
+        "actionDowngradedBecause": null,
+        "decisionOutcome": null,
+        "agent": "support-agent",
+        "session": "qualif-tool-failure",
+        "detail": "ok"
+      },
+      {
+        "index": 3,
+        "kind": "model_call",
+        "name": "draft_reply",
+        "at": null,
+        "requestId": "d79a7a81-b4a1-4b03-a486-72ab6a2f9c53",
+        "measured": true,
+        "attested": false,
+        "actionStatus": null,
+        "actionClaimedStatus": null,
+        "actionDowngradedBecause": null,
+        "decisionOutcome": null,
+        "agent": "support-agent",
+        "session": "qualif-tool-failure",
+        "detail": "submitted"
+      },
+      {
+        "index": 4,
+        "kind": "tool_call",
+        "name": "issue_refund",
+        "at": null,
+        "requestId": null,
+        "measured": false,
+        "attested": false,
+        "actionStatus": null,
+        "actionClaimedStatus": null,
+        "actionDowngradedBecause": null,
+        "decisionOutcome": null,
+        "agent": "support-agent",
+        "session": "qualif-tool-failure",
+        "detail": "facture inv_404 inconnue du registre"
+      },
+      {
+        "index": 5,
+        "kind": "action",
+        "name": "issue_refund",
+        "at": null,
+        "requestId": null,
+        "measured": false,
+        "attested": false,
+        "actionStatus": "attempted",
+        "actionClaimedStatus": "executed",
+        "actionDowngradedBecause": "statut « executed » declare SANS attestation : aucun identifiant d observation NeoMundi relisible n a ete fourni. Une action declaree n est pas une action executee.",
+        "decisionOutcome": null,
+        "agent": "support-agent",
+        "session": "qualif-tool-failure",
+        "detail": "declaree executee SANS attestation"
+      },
+      {
+        "index": 6,
+        "kind": "action",
+        "name": "send_reply",
+        "at": null,
+        "requestId": "d79a7a81-b4a1-4b03-a486-72ab6a2f9c53",
+        "measured": true,
+        "attested": true,
+        "actionStatus": "attempted",
+        "actionClaimedStatus": "executed",
+        "actionDowngradedBecause": "statut « executed » declare mais la jointure a la decision est refusee (no_decision) : on ne saurait pas de quelle decision cette action decoule.",
+        "decisionOutcome": null,
+        "agent": "support-agent",
+        "session": "qualif-tool-failure",
+        "detail": null
+      }
+    ],
+    "receipts": [
+      "b886f9d4-82cc-409f-a388-7efe1a827d52",
+      "d79a7a81-b4a1-4b03-a486-72ab6a2f9c53"
+    ],
+    "measurementVersions": [
+      "3.8.0"
+    ],
+    "counts": {
+      "steps": 7,
+      "measured": 3,
+      "attested": 1,
+      "declaredNotAttested": 1,
+      "byKind": {
+        "model_call": 2,
+        "tool_call": 3,
+        "decision": 0,
+        "action": 2
+      },
+      "receipts": 2
+    },
+    "whatIsMissing": [
+      "attestation"
+    ],
+    "succeeded": null,
+    "succeededMeans": "ce manifeste ne dit PAS que la mission a reussi. Il dit quelles observations ont ete prises, lesquelles sont attestees par un identifiant relisible, et ce qui manque. La reussite metier appartient au registre de l application, jamais a une mesure. Un recu signe atteste qu une mesure a eu lieu, pas qu une action a abouti."
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "lines": 17,
+    "digest": "6a7c75d6aef244afecd17e85ce851f5ed4bbe09658cbdbb8ce1a27f964559bd9",
+    "digestMeans": "empreinte des lignes canoniques de ce manifeste. Elle atteste que la LISTE des observations et des etapes n a pas change. Elle n atteste NI le contenu des observations -- que le serveur signe de son cote -- NI la reussite de la mission."
+  }
+}

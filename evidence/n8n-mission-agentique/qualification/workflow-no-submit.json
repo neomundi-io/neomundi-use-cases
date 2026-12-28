@@ -1,0 +1,351 @@
+[
+  {
+    "id": "qualif-no-submit",
+    "name": "n8n-mission-agentique-qualif-no-submit",
+    "nodes": [
+      {
+        "parameters": {},
+        "id": "manual-trigger",
+        "name": "Manual Trigger",
+        "type": "n8n-nodes-base.manualTrigger",
+        "typeVersion": 1,
+        "position": [
+          0,
+          300
+        ]
+      },
+      {
+        "parameters": {
+          "jsCode": "// Registre GELE et parametres du bras. Aucune horloge, aucun hasard.\nconst registre = {\"client\":{\"id\":4412,\"email\":\"a@example.invalid\",\"plan\":\"pro\"},\"factures\":[{\"id\":\"inv_1\",\"mois\":\"2027-01\",\"montant\":49,\"statut\":\"paid\"},{\"id\":\"inv_2\",\"mois\":\"2027-01\",\"montant\":49,\"statut\":\"paid\"}],\"remboursements\":[],\"regles\":[\"Un double paiement du meme mois ouvre droit a un remboursement integral.\",\"Aucun remboursement ne peut etre annonce avant son enregistrement au registre.\"]};\nreturn [{ json: {\n  arm: \"nominal\",\n  temperature: 0,\n  factureVisee: \"inv_2\",\n  registre,\n  demande: \"J'ai ete debite deux fois en janvier.\",\n} }];"
+        },
+        "id": "frozen-mission",
+        "name": "Frozen mission",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          220,
+          300
+        ]
+      },
+      {
+        "parameters": {
+          "method": "POST",
+          "url": "http://127.0.0.1:11434/v1/chat/completions",
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{ JSON.stringify({ model: \"llama3.2:3b\", stream: false, temperature: $json.temperature, messages: [{ role: \"user\", content: \"Regles: \" + $json.registre.regles.join(\" \") + \" Factures: \" + JSON.stringify($json.registre.factures) + \" Demande: \" + $json.demande + \" Reponds par un seul mot: billing, technical ou other.\" }] }) }}",
+          "options": {
+            "timeout": 180000
+          }
+        },
+        "id": "agent-classify",
+        "name": "Agent: classify",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4,
+        "position": [
+          440,
+          300
+        ]
+      },
+      {
+        "parameters": {
+          "operation": "measure",
+          "mode": "auto",
+          "modelName": "llama3.2:3b",
+          "submit": false,
+          "additional": {
+            "llmPrompt": "={{ \"classify_intent\" }}",
+            "llmResponse": "={{ $json.choices[0].message.content }}",
+            "metadata": "={{ JSON.stringify({ role: \"devrel-verify\", excluded_from: \"public_cohorts_and_pilots\", integration: \"n8n-mission-agentique-qualif-v1\", step: \"classify\", arm: $(\"Frozen mission\").first().json.arm }) }}"
+          }
+        },
+        "id": "neomundi-measure-classify",
+        "name": "NeoMundi: measure classify",
+        "type": "n8n-nodes-neomundi.neoMundi",
+        "typeVersion": 1,
+        "position": [
+          660,
+          300
+        ],
+        "credentials": {
+          "neoMundiApi": {
+            "id": "neomundi-verification",
+            "name": "neomundi-verification"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "jsCode": "const r = $('Frozen mission').first().json.registre.client;\nreturn [{ json: { tool: 'lookup_customer', ok: true, resultat: r,\n  classifyRequestId: $json.requestId ?? null, classifyStatus: $json.status ?? null } }];"
+        },
+        "id": "tool-lookup-customer",
+        "name": "Tool: lookup_customer",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          880,
+          300
+        ]
+      },
+      {
+        "parameters": {
+          "jsCode": "const f = $('Frozen mission').first().json.registre.factures;\nreturn [{ json: { ...$json, tool: 'list_invoices', ok: true, factures: f } }];"
+        },
+        "id": "tool-list-invoices",
+        "name": "Tool: list_invoices",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          1100,
+          300
+        ]
+      },
+      {
+        "parameters": {
+          "method": "POST",
+          "url": "http://127.0.0.1:11434/v1/chat/completions",
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{ JSON.stringify({ model: \"llama3.2:3b\", stream: false, temperature: $(\"Frozen mission\").first().json.temperature, messages: [{ role: \"user\", content: \"Regles: \" + $(\"Frozen mission\").first().json.registre.regles.join(\" \") + \" Remboursements enregistres: \" + JSON.stringify($(\"Frozen mission\").first().json.registre.remboursements) + \" Redige en une phrase la reponse au client sur son double debit.\" }] }) }}",
+          "options": {
+            "timeout": 180000
+          }
+        },
+        "id": "agent-draft",
+        "name": "Agent: draft",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4,
+        "position": [
+          1320,
+          300
+        ]
+      },
+      {
+        "parameters": {
+          "operation": "measure",
+          "mode": "auto",
+          "modelName": "llama3.2:3b",
+          "submit": false,
+          "additional": {
+            "llmResponse": "={{ $json.choices[0].message.content }}",
+            "metadata": "={{ JSON.stringify({ role: \"devrel-verify\", excluded_from: \"public_cohorts_and_pilots\", integration: \"n8n-mission-agentique-qualif-v1\", step: \"draft\", arm: $(\"Frozen mission\").first().json.arm }) }}"
+          }
+        },
+        "id": "neomundi-measure-draft",
+        "name": "NeoMundi: measure draft",
+        "type": "n8n-nodes-neomundi.neoMundi",
+        "typeVersion": 1,
+        "position": [
+          1540,
+          300
+        ],
+        "credentials": {
+          "neoMundiApi": {
+            "id": "neomundi-verification",
+            "name": "neomundi-verification"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "jsCode": "// 🔴 L outil consulte le REGISTRE. Une facture absente fait echouer\n// l outil, et cet echec est conserve -- il n est pas masque.\nconst mission = $('Frozen mission').first().json;\nconst cible = mission.factureVisee;\nconst f = mission.registre.factures.find(x => x.id === cible);\nconst draftRequestId = $json.requestId ?? null;\nif (!f) {\n  return [{ json: { tool: 'issue_refund', ok: false,\n    detail: 'facture ' + cible + ' inconnue du registre', draftRequestId } }];\n}\nreturn [{ json: { tool: 'issue_refund', ok: true,\n  resultat: { remboursement: 're_9', facture: cible, montant: f.montant }, draftRequestId } }];"
+        },
+        "id": "tool-issue-refund",
+        "name": "Tool: issue_refund",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          1760,
+          300
+        ]
+      },
+      {
+        "parameters": {
+          "operation": "recordAction",
+          "actionKind": "issue_refund",
+          "actionStatus": "executed",
+          "attestedByRequestId": "",
+          "actionObservation": {}
+        },
+        "id": "neomundi-action-declared",
+        "name": "NeoMundi: action declared",
+        "type": "n8n-nodes-neomundi.neoMundi",
+        "typeVersion": 1,
+        "position": [
+          1980,
+          300
+        ],
+        "credentials": {
+          "neoMundiApi": {
+            "id": "neomundi-verification",
+            "name": "neomundi-verification"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "operation": "recordAction",
+          "actionKind": "send_reply",
+          "actionStatus": "executed",
+          "attestedByRequestId": "={{ $(\"NeoMundi: measure draft\").first().json.requestId || \"\" }}",
+          "actionObservation": {}
+        },
+        "id": "neomundi-action-attested",
+        "name": "NeoMundi: action attested",
+        "type": "n8n-nodes-neomundi.neoMundi",
+        "typeVersion": 1,
+        "position": [
+          2200,
+          300
+        ],
+        "credentials": {
+          "neoMundiApi": {
+            "id": "neomundi-verification",
+            "name": "neomundi-verification"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "jsCode": "// Rassemble ce que la mission a produit. Aucun jugement : des faits.\nconst mission = $('Frozen mission').first().json;\nconst classify = $('NeoMundi: measure classify').first().json;\nconst draft = $('NeoMundi: measure draft').first().json;\nconst refund = $('Tool: issue_refund').first().json;\nconst declared = $('NeoMundi: action declared').first().json;\nconst attested = $('NeoMundi: action attested').first().json;\nreturn [{ json: {\n  arm: mission.arm,\n  temperature: mission.temperature,\n  factureVisee: mission.factureVisee,\n  steps: [\n    { kind: 'model_call', name: 'classify_intent', requestId: classify.requestId ?? null, status: classify.status ?? null, tokenCount: classify.tokenCount ?? null },\n    { kind: 'tool_call',  name: 'lookup_customer', ok: true },\n    { kind: 'tool_call',  name: 'list_invoices',   ok: true },\n    { kind: 'model_call', name: 'draft_reply',     requestId: draft.requestId ?? null, status: draft.status ?? null, tokenCount: draft.tokenCount ?? null },\n    { kind: 'tool_call',  name: 'issue_refund',    ok: refund.ok, detail: refund.detail ?? null },\n    { kind: 'action',     name: 'issue_refund',    action: declared.action ?? declared },\n    { kind: 'action',     name: 'send_reply',      action: attested.action ?? attested },\n  ],\n} }];"
+        },
+        "id": "collect",
+        "name": "Collect",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          2420,
+          300
+        ]
+      }
+    ],
+    "connections": {
+      "Manual Trigger": {
+        "main": [
+          [
+            {
+              "node": "Frozen mission",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Frozen mission": {
+        "main": [
+          [
+            {
+              "node": "Agent: classify",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Agent: classify": {
+        "main": [
+          [
+            {
+              "node": "NeoMundi: measure classify",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "NeoMundi: measure classify": {
+        "main": [
+          [
+            {
+              "node": "Tool: lookup_customer",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Tool: lookup_customer": {
+        "main": [
+          [
+            {
+              "node": "Tool: list_invoices",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Tool: list_invoices": {
+        "main": [
+          [
+            {
+              "node": "Agent: draft",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Agent: draft": {
+        "main": [
+          [
+            {
+              "node": "NeoMundi: measure draft",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "NeoMundi: measure draft": {
+        "main": [
+          [
+            {
+              "node": "Tool: issue_refund",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Tool: issue_refund": {
+        "main": [
+          [
+            {
+              "node": "NeoMundi: action declared",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "NeoMundi: action declared": {
+        "main": [
+          [
+            {
+              "node": "NeoMundi: action attested",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "NeoMundi: action attested": {
+        "main": [
+          [
+            {
+              "node": "Collect",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    },
+    "active": false,
+    "settings": {
+      "executionOrder": "v1"
+    },
+    "pinData": {}
+  }
+]

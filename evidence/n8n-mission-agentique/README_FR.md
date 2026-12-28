@@ -1,6 +1,6 @@
 # Une mission agentique mesurée : un agent, trois outils, deux passes
 
-[English](README.md) · [Reproduire](REPRODUIRE.md) · [Cas réservations](../n8n-neomundi-reservations/README_FR.md) · [Connecteur](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/n8n)
+[English](README.md) · [Reproduire](REPRODUIRE.md) · 🟢 [**Qualification sur un n8n réel : 11 exécutions, 20 reçus vérifiés**](qualification/README_FR.md) · [Cas réservations](../n8n-neomundi-reservations/README_FR.md) · [Connecteur](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/n8n)
 
 Le 28 décembre 2026, la même mission de support a été exécutée **deux fois** :
 un appel de modèle de classement, trois appels d'outils contre un registre
