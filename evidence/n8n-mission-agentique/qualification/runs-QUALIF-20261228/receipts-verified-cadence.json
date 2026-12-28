@@ -1,0 +1,342 @@
+[
+  {
+    "execution": "nominal-1",
+    "requestId": "516ee605-9ec5-4341-b80b-6e6967593555",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "nominal-1",
+    "requestId": "57ca31b5-93fc-4114-ad52-3c8c7d1fe0c7",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "nominal-2",
+    "requestId": "c1645226-65f1-47a0-ad6a-f884f06b2906",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "nominal-2",
+    "requestId": "78c38aeb-e4d6-42c0-a8cd-e76655b85c73",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "nominal-3",
+    "requestId": "c622b807-e878-44b8-8a32-143af6664427",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "nominal-3",
+    "requestId": "d6e17f8e-6f21-408a-ac55-203679aeeed3",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "nominal-4",
+    "requestId": "28c37da4-2406-4413-8e69-9bf3f85a16c0",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "nominal-4",
+    "requestId": "a3afd9c2-1e4d-4361-af9c-a371e21f5088",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "tool-failure-1",
+    "requestId": "92b1c869-5db1-40a1-a0fa-ef1b75adb042",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "tool-failure-1",
+    "requestId": "c4e46eb3-0c0b-4b0c-a3f1-28c581983b8a",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "tool-failure-2",
+    "requestId": "91ad3e89-bce1-4ea7-828e-a25c1b8e5046",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "tool-failure-2",
+    "requestId": "01a8cb98-6b5c-474a-ba5d-99ec54144f2c",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "tool-failure-3",
+    "requestId": "b886f9d4-82cc-409f-a388-7efe1a827d52",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "tool-failure-3",
+    "requestId": "d79a7a81-b4a1-4b03-a486-72ab6a2f9c53",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "temperature-1",
+    "requestId": "ea8a5162-508a-432d-a626-09c33b63eae7",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "temperature-1",
+    "requestId": "e9b1740f-2931-4435-97e7-be233c0b2738",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "temperature-2",
+    "requestId": "79d7199d-c1cc-48f5-bb7b-ad066650228b",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "temperature-2",
+    "requestId": "e84e298b-ea02-4a29-b787-7303d3aea56d",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "temperature-3",
+    "requestId": "f10a59d8-6b69-45ae-b704-b17b6b7d2700",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  },
+  {
+    "execution": "temperature-3",
+    "requestId": "c3ad270e-51b3-43f7-985f-660544df6e25",
+    "relue": true,
+    "contratEmis": true,
+    "valid": true,
+    "payloadHashMatch": true,
+    "keyId": "neomundi-rgc-2026-01",
+    "hashAlgorithm": "sha256",
+    "canonicalization": "sorted-json-utf8",
+    "measurementVersionAtEmission": "3.8.0",
+    "statutsHttp": {
+      "govern": 200,
+      "contracts": 200,
+      "verify": 200
+    }
+  }
+]

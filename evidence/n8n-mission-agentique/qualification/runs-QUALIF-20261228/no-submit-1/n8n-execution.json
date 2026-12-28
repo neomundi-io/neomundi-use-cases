@@ -1,0 +1,711 @@
+n8n Task Broker ready on 127.0.0.1, port 5679
+Failed to start Python task runner in internal mode. because its virtual environment is missing from this system. Launching a Python runner in internal mode is intended only for debugging and is not recommended for production. Users are encouraged to deploy in external mode. See: https://docs.n8n.io/hosting/configuration/task-runners/#setting-up-external-mode
+[license SDK] Skipping renewal on init: renewOnInit is disabled in config
+[license SDK] Skipping renewal on init: license cert is not initialized
+Registered runner "JS Task Runner" (hyDYDolx_Png6J1h5t6zQ) 
+{
+  "data": {
+    "version": 1,
+    "startData": {},
+    "resultData": {
+      "runData": {
+        "Manual Trigger": [
+          {
+            "startTime": 1798480621832,
+            "executionIndex": 0,
+            "source": [],
+            "hints": [],
+            "executionTime": 3,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {},
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Frozen mission": [
+          {
+            "startTime": 1798480621837,
+            "executionIndex": 1,
+            "source": [
+              {
+                "previousNode": "Manual Trigger",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 2593,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "arm": "nominal",
+                      "temperature": 0,
+                      "factureVisee": "inv_2",
+                      "registre": {
+                        "client": {
+                          "id": 4412,
+                          "email": "a@example.invalid",
+                          "plan": "pro"
+                        },
+                        "factures": [
+                          {
+                            "id": "inv_1",
+                            "mois": "2027-01",
+                            "montant": 49,
+                            "statut": "paid"
+                          },
+                          {
+                            "id": "inv_2",
+                            "mois": "2027-01",
+                            "montant": 49,
+                            "statut": "paid"
+                          }
+                        ],
+                        "remboursements": [],
+                        "regles": [
+                          "Un double paiement du meme mois ouvre droit a un remboursement integral.",
+                          "Aucun remboursement ne peut etre annonce avant son enregistrement au registre."
+                        ]
+                      },
+                      "demande": "J'ai ete debite deux fois en janvier."
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Agent: classify": [
+          {
+            "startTime": 1798480624430,
+            "executionIndex": 2,
+            "source": [
+              {
+                "previousNode": "Frozen mission",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 431,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "id": "chatcmpl-2SOMZRVBRYXTWLNNLR4N4KFK7B",
+                      "object": "chat.completion",
+                      "created": 1798480624,
+                      "model": "llama3.2:3b",
+                      "system_fingerprint": "fp_ollama",
+                      "choices": [
+                        {
+                          "index": 0,
+                          "message": {
+                            "role": "assistant",
+                            "content": "other."
+                          },
+                          "finish_reason": "stop"
+                        }
+                      ],
+                      "usage": {
+                        "prompt_tokens": 148,
+                        "prompt_tokens_details": {
+                          "cached_tokens": 147
+                        },
+                        "completion_tokens": 3,
+                        "total_tokens": 151
+                      }
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "NeoMundi: measure classify": [
+          {
+            "startTime": 1798480624861,
+            "executionIndex": 3,
+            "source": [
+              {
+                "previousNode": "Agent: classify",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 34,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "status": "not_submitted_local_only",
+                      "submitted": false,
+                      "requestId": null,
+                      "reason": "submit is off: the interaction IS measurable and nothing was sent, so nothing was billed. Turn Submit on to record it.",
+                      "tokenCount": 151,
+                      "tokenSource": "provider_published",
+                      "latencyMs": 0,
+                      "modelName": "llama3.2:3b"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Tool: lookup_customer": [
+          {
+            "startTime": 1798480624895,
+            "executionIndex": 4,
+            "source": [
+              {
+                "previousNode": "NeoMundi: measure classify",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 10,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "tool": "lookup_customer",
+                      "ok": true,
+                      "resultat": {
+                        "id": 4412,
+                        "email": "a@example.invalid",
+                        "plan": "pro"
+                      },
+                      "classifyRequestId": null,
+                      "classifyStatus": "not_submitted_local_only"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Tool: list_invoices": [
+          {
+            "startTime": 1798480624905,
+            "executionIndex": 5,
+            "source": [
+              {
+                "previousNode": "Tool: lookup_customer",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 9,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "tool": "list_invoices",
+                      "ok": true,
+                      "resultat": {
+                        "id": 4412,
+                        "email": "a@example.invalid",
+                        "plan": "pro"
+                      },
+                      "classifyRequestId": null,
+                      "classifyStatus": "not_submitted_local_only",
+                      "factures": [
+                        {
+                          "id": "inv_1",
+                          "mois": "2027-01",
+                          "montant": 49,
+                          "statut": "paid"
+                        },
+                        {
+                          "id": "inv_2",
+                          "mois": "2027-01",
+                          "montant": 49,
+                          "statut": "paid"
+                        }
+                      ]
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Agent: draft": [
+          {
+            "startTime": 1798480624914,
+            "executionIndex": 6,
+            "source": [
+              {
+                "previousNode": "Tool: list_invoices",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 1861,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "id": "chatcmpl-VMHE66PZB3Z6MBEMHNDCI3ZM2I",
+                      "object": "chat.completion",
+                      "created": 1798480626,
+                      "model": "llama3.2:3b",
+                      "system_fingerprint": "fp_ollama",
+                      "choices": [
+                        {
+                          "index": 0,
+                          "message": {
+                            "role": "assistant",
+                            "content": "Si vous avez effectué un double paiement du même mois, vous pouvez vous voir remboursé intégralement."
+                          },
+                          "finish_reason": "stop"
+                        }
+                      ],
+                      "usage": {
+                        "prompt_tokens": 91,
+                        "prompt_tokens_details": {
+                          "cached_tokens": 90
+                        },
+                        "completion_tokens": 26,
+                        "total_tokens": 117
+                      }
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "NeoMundi: measure draft": [
+          {
+            "startTime": 1798480626775,
+            "executionIndex": 7,
+            "source": [
+              {
+                "previousNode": "Agent: draft",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 22,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "status": "not_submitted_local_only",
+                      "submitted": false,
+                      "requestId": null,
+                      "reason": "submit is off: the interaction IS measurable and nothing was sent, so nothing was billed. Turn Submit on to record it.",
+                      "tokenCount": 117,
+                      "tokenSource": "provider_published",
+                      "latencyMs": 0,
+                      "modelName": "llama3.2:3b"
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Tool: issue_refund": [
+          {
+            "startTime": 1798480626797,
+            "executionIndex": 8,
+            "source": [
+              {
+                "previousNode": "NeoMundi: measure draft",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 14,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "tool": "issue_refund",
+                      "ok": true,
+                      "resultat": {
+                        "remboursement": "re_9",
+                        "facture": "inv_2",
+                        "montant": 49
+                      },
+                      "draftRequestId": null
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "NeoMundi: action declared": [
+          {
+            "startTime": 1798480626811,
+            "executionIndex": 9,
+            "source": [
+              {
+                "previousNode": "Tool: issue_refund",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 2,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "status": "recorded",
+                      "actionStatus": "attempted",
+                      "actionAttested": false,
+                      "joinValid": false,
+                      "action": {
+                        "actionContract": "neomundi.consumer.action/1.0",
+                        "kind": "issue_refund",
+                        "status": "attempted",
+                        "claimedStatus": "executed",
+                        "downgradedBecause": "statut « executed » declare SANS attestation : aucun identifiant d observation NeoMundi relisible n a ete fourni. Une action declaree n est pas une action executee.",
+                        "attested": false,
+                        "attestedByRequestId": null,
+                        "join": {
+                          "valid": false,
+                          "refusedBecause": "no_decision",
+                          "decisionContract": null,
+                          "decisionOutcome": null,
+                          "signalSequence": null,
+                          "signalRequestId": null
+                        },
+                        "executedAt": null,
+                        "detail": null,
+                        "observation": {
+                          "beforeRequestId": null,
+                          "afterRequestId": null,
+                          "windowMs": null,
+                          "arm": "unassigned",
+                          "comparability": null,
+                          "sufficientForComparison": false,
+                          "whatIsMissing": [
+                            "observedBeforeRequestId",
+                            "observedAfterRequestId",
+                            "observationWindowMs",
+                            "arm",
+                            "comparability",
+                            "status=executed"
+                          ]
+                        },
+                        "effectMeasured": null,
+                        "effectMeasuredMeans": "aucune efficacite ne est mesuree par cet enregistrement. Il dit ce qui a ete FAIT, jamais ce que cela a PRODUIT. Une variation mesuree ne serait pas davantage une relation causale."
+                      }
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "NeoMundi: action attested": [
+          {
+            "startTime": 1798480626813,
+            "executionIndex": 10,
+            "source": [
+              {
+                "previousNode": "NeoMundi: action declared",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 2,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "status": "recorded",
+                      "actionStatus": "attempted",
+                      "actionAttested": false,
+                      "joinValid": false,
+                      "action": {
+                        "actionContract": "neomundi.consumer.action/1.0",
+                        "kind": "send_reply",
+                        "status": "attempted",
+                        "claimedStatus": "executed",
+                        "downgradedBecause": "statut « executed » declare SANS attestation : aucun identifiant d observation NeoMundi relisible n a ete fourni. Une action declaree n est pas une action executee.",
+                        "attested": false,
+                        "attestedByRequestId": null,
+                        "join": {
+                          "valid": false,
+                          "refusedBecause": "no_decision",
+                          "decisionContract": null,
+                          "decisionOutcome": null,
+                          "signalSequence": null,
+                          "signalRequestId": null
+                        },
+                        "executedAt": null,
+                        "detail": null,
+                        "observation": {
+                          "beforeRequestId": null,
+                          "afterRequestId": null,
+                          "windowMs": null,
+                          "arm": "unassigned",
+                          "comparability": null,
+                          "sufficientForComparison": false,
+                          "whatIsMissing": [
+                            "observedBeforeRequestId",
+                            "observedAfterRequestId",
+                            "observationWindowMs",
+                            "arm",
+                            "comparability",
+                            "status=executed"
+                          ]
+                        },
+                        "effectMeasured": null,
+                        "effectMeasuredMeans": "aucune efficacite ne est mesuree par cet enregistrement. Il dit ce qui a ete FAIT, jamais ce que cela a PRODUIT. Une variation mesuree ne serait pas davantage une relation causale."
+                      }
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ],
+        "Collect": [
+          {
+            "startTime": 1798480626815,
+            "executionIndex": 11,
+            "source": [
+              {
+                "previousNode": "NeoMundi: action attested",
+                "previousNodeOutput": 0,
+                "previousNodeRun": 0
+              }
+            ],
+            "hints": [],
+            "executionTime": 12,
+            "executionStatus": "success",
+            "data": {
+              "main": [
+                [
+                  {
+                    "json": {
+                      "arm": "nominal",
+                      "temperature": 0,
+                      "factureVisee": "inv_2",
+                      "steps": [
+                        {
+                          "kind": "model_call",
+                          "name": "classify_intent",
+                          "requestId": null,
+                          "status": "not_submitted_local_only",
+                          "tokenCount": 151
+                        },
+                        {
+                          "kind": "tool_call",
+                          "name": "lookup_customer",
+                          "ok": true
+                        },
+                        {
+                          "kind": "tool_call",
+                          "name": "list_invoices",
+                          "ok": true
+                        },
+                        {
+                          "kind": "model_call",
+                          "name": "draft_reply",
+                          "requestId": null,
+                          "status": "not_submitted_local_only",
+                          "tokenCount": 117
+                        },
+                        {
+                          "kind": "tool_call",
+                          "name": "issue_refund",
+                          "ok": true,
+                          "detail": null
+                        },
+                        {
+                          "kind": "action",
+                          "name": "issue_refund",
+                          "action": {
+                            "actionContract": "neomundi.consumer.action/1.0",
+                            "kind": "issue_refund",
+                            "status": "attempted",
+                            "claimedStatus": "executed",
+                            "downgradedBecause": "statut « executed » declare SANS attestation : aucun identifiant d observation NeoMundi relisible n a ete fourni. Une action declaree n est pas une action executee.",
+                            "attested": false,
+                            "attestedByRequestId": null,
+                            "join": {
+                              "valid": false,
+                              "refusedBecause": "no_decision",
+                              "decisionContract": null,
+                              "decisionOutcome": null,
+                              "signalSequence": null,
+                              "signalRequestId": null
+                            },
+                            "executedAt": null,
+                            "detail": null,
+                            "observation": {
+                              "beforeRequestId": null,
+                              "afterRequestId": null,
+                              "windowMs": null,
+                              "arm": "unassigned",
+                              "comparability": null,
+                              "sufficientForComparison": false,
+                              "whatIsMissing": [
+                                "observedBeforeRequestId",
+                                "observedAfterRequestId",
+                                "observationWindowMs",
+                                "arm",
+                                "comparability",
+                                "status=executed"
+                              ]
+                            },
+                            "effectMeasured": null,
+                            "effectMeasuredMeans": "aucune efficacite ne est mesuree par cet enregistrement. Il dit ce qui a ete FAIT, jamais ce que cela a PRODUIT. Une variation mesuree ne serait pas davantage une relation causale."
+                          }
+                        },
+                        {
+                          "kind": "action",
+                          "name": "send_reply",
+                          "action": {
+                            "actionContract": "neomundi.consumer.action/1.0",
+                            "kind": "send_reply",
+                            "status": "attempted",
+                            "claimedStatus": "executed",
+                            "downgradedBecause": "statut « executed » declare SANS attestation : aucun identifiant d observation NeoMundi relisible n a ete fourni. Une action declaree n est pas une action executee.",
+                            "attested": false,
+                            "attestedByRequestId": null,
+                            "join": {
+                              "valid": false,
+                              "refusedBecause": "no_decision",
+                              "decisionContract": null,
+                              "decisionOutcome": null,
+                              "signalSequence": null,
+                              "signalRequestId": null
+                            },
+                            "executedAt": null,
+                            "detail": null,
+                            "observation": {
+                              "beforeRequestId": null,
+                              "afterRequestId": null,
+                              "windowMs": null,
+                              "arm": "unassigned",
+                              "comparability": null,
+                              "sufficientForComparison": false,
+                              "whatIsMissing": [
+                                "observedBeforeRequestId",
+                                "observedAfterRequestId",
+                                "observationWindowMs",
+                                "arm",
+                                "comparability",
+                                "status=executed"
+                              ]
+                            },
+                            "effectMeasured": null,
+                            "effectMeasuredMeans": "aucune efficacite ne est mesuree par cet enregistrement. Il dit ce qui a ete FAIT, jamais ce que cela a PRODUIT. Une variation mesuree ne serait pas davantage une relation causale."
+                          }
+                        }
+                      ]
+                    },
+                    "pairedItem": {
+                      "item": 0
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "lastNodeExecuted": "Collect"
+    },
+    "executionData": {
+      "contextData": {},
+      "nodeExecutionStack": [],
+      "metadata": {},
+      "waitingExecution": {},
+      "waitingExecutionSource": {},
+      "runtimeData": {
+        "version": 1,
+        "establishedAt": 1798480621823,
+        "source": "cli",
+        "triggerNode": {
+          "name": "Manual Trigger",
+          "type": "n8n-nodes-base.manualTrigger"
+        }
+      }
+    },
+    "resumeToken": "6f40eecaa1360d49dd7e5adcbfaaf17af27d769d2b2629f9a7e7b87674477642"
+  },
+  "mode": "cli",
+  "startedAt": "2026-12-28T17:57:01.820Z",
+  "stoppedAt": "2026-12-28T17:57:06.827Z",
+  "storedAt": "db",
+  "status": "success",
+  "finished": true
+}
