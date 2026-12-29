@@ -2,6 +2,8 @@
 
 [English](README.md) · [Télécharger l’archive v1](n8n-neomundi-reservations-v1.zip?raw=1) · [Empreinte SHA-256](n8n-neomundi-reservations-v1.zip.sha256)
 
+> **Précision du 29 décembre 2026 :** le post LinkedIn « 40 réponses SAV / +12 erreurs » renvoie à cette page, mais concerne un lot distinct de l’essai des dix réservations ci-dessous. Son protocole et ses traces restent à rapprocher. [Lire la clarification sur la baseline, les intervalles à 95 % et les pièces manquantes](SAV40_METHOD_NOTE_2026-12-29.md).
+
 Le 18 décembre 2026, nous avons exécuté deux fois le même workflow sur dix cas fictifs. Le contrôle n8n compare l’identifiant, le statut et le créneau du reçu structuré au registre. La variante ajoute une mesure NeoMundi du texte destiné au client, avec le registre et les règles de réservation comme contexte. Un score d’hallucination factuelle strictement supérieur à 0,3 déclenche une alerte de revue.
 
 | À chacun des deux passages | Contrôle du reçu dans n8n | Même contrôle avec NeoMundi |
