@@ -16,6 +16,8 @@
 
 [Une mission agentique mesurée](evidence/n8n-mission-agentique/README_FR.md) exécute **deux fois** la même mission de support — un agent, trois outils, sept étapes — et vérifie ses quatre reçus indépendamment (`valid: true`, `payload_hash_match: true`, `measurement_version 3.8.0`). 🔴 2 étapes sur 7 portent une observation, une action déclarée exécutée **sans attestation** est dégradée et conservée, et `succeeded` vaut `null` : un reçu signé atteste une mesure, jamais un résultat métier.
 
+**NeoMundi Agentic Metrology sur n8n.** [La qualification](evidence/n8n-mission-agentique/qualification/README_FR.md) documente 11 exécutions et 20 reçus vérifiés. [Campaign 001 sur Station](https://station.neomundi.org/agentic-mission-001.html) utilise le connecteur 0.2.0 pour observer Llama et Mistral sur les mêmes scénarios de remboursement simulé.
+
 [Une mesure, trois résultats](evidence/one-measure-three-results/README_FR.md) présente trois cas Station du **16 décembre 2026**. Apple sur Apertus et Dollar General sur Mistral renvoient à leur rapport financier et à leur mesure signée. Le dossier MED sur PubMedQA est téléchargeable avec son vérificateur hors ligne.
 
 ## Index des pilotes
