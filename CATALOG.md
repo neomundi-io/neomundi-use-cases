@@ -8,6 +8,8 @@
 
 ## Verifiable public examples
 
+[FinRobot · Does FinRobot preserve the provisional status of figures after a calculation?](evidence/finrobot/README.md)
+
 [REINVENT 4 · Can a reviewer recover the run settings from the JSON alone?](evidence/reinvent4/README.md) In REINVENT 4.9.34 the JSON records seed 123 when supplied in the input file. When supplied on the command line, it records `null`.
 
 [Cohere document grounding](evidence/cohere-document-grounding/README.md) shows how to check claims in a reply against supplied documents. The case includes the synthetic corpus, results and REST protocol.

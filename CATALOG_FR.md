@@ -8,6 +8,8 @@
 
 ## Exemples publics vérifiables
 
+[FinRobot · FinRobot conserve-t-il le statut provisoire des chiffres après un calcul ?](evidence/finrobot/README_FR.md)
+
 [REINVENT 4 · Peut-on retrouver les réglages d’une expérience avec son seul fichier JSON ?](evidence/reinvent4/README_FR.md) Avec REINVENT 4.9.34, la graine 123 apparaît dans le JSON quand elle figure dans le fichier de départ. Quand elle est fournie au lancement, le JSON indique `null`.
 
 [Ancrage documentaire Cohere](evidence/cohere-document-grounding/README_FR.md) montre comment contrôler les affirmations d’une réponse face aux documents fournis. Le dossier contient le corpus fictif, les résultats et le protocole REST.
