@@ -2,6 +2,8 @@
 
 [English](README.md) · [Reproduire](REPRODUIRE.md) · 🟢 [**Qualification sur un n8n réel : 11 exécutions, 20 reçus vérifiés**](qualification/README_FR.md) · [Cas réservations](../n8n-neomundi-reservations/README_FR.md) · [Connecteur](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/n8n)
 
+Pour utiliser le connecteur aujourd’hui, consultez le [guide du correctif 0.2.1 et la version disponible sur npm](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/main/README_FR.md#neomundi-agentic-metrology).
+
 Le 28 décembre 2026, la même mission de support a été exécutée **deux fois** :
 un appel de modèle de classement, trois appels d'outils contre un registre
 gelé, un appel de modèle de rédaction, et trois actions consignées. Chaque

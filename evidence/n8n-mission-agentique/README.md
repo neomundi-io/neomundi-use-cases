@@ -2,6 +2,8 @@
 
 [Français](README_FR.md) · [Reproduce](REPRODUIRE.md) · 🟢 [**Qualification on a real n8n: 11 executions, 20 receipts verified**](qualification/README.md) · [Booking use case](../n8n-neomundi-reservations/README.md) · [Connector](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/n8n)
 
+To use the connector today, see the [0.2.1 patch guide and npm availability](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/main/README.md#neomundi-agentic-metrology).
+
 On 28 December 2026, the same support mission was run **twice**: a classifying
 model call, three tool calls against a frozen ledger, a drafting model call,
 and three recorded actions. Every model call produced a **real NeoMundi
